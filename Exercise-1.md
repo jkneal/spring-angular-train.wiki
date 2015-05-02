@@ -1,6 +1,6 @@
 > **Exercise 1**
 > 
-> Basic Entity Mappings
+> Entity and Primary Key Mapping
 
 ## INSTRUCTIONS
 
