@@ -12,7 +12,7 @@
  | edu.train.product.Product | PRODUCT_T   |
  | edu.train.order.Order | ORDER_T |
 
-2. In store, add a field named `id` with type `int`. Now, set this as the Id for the store entity. Finally, specify the Id should use be a generated value using the **identity** strategy.
+2. In store, add a field named `id` with type `int`. Now, set this as the Id for the store entity. Finally, specify the Id should is a generated value and uses the **identity** strategy.
 
 ## VERIFICATION
 
