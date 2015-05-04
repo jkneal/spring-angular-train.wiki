@@ -16,7 +16,7 @@
 
 3. In `Order`, add a field named `id` with type `int`. Now, set this as the Id for the store entity. Finally, specify the Id is a generated value and uses the **sequence** strategy. The sequence name is `ORDER_SEQ`.
 
-4. In `Store', add a field named `name` with type `String`, and a field named `owner` with type `String`. Set both of these fields as Ids. Now, specify the entity uses `StorePK` as an Id class.
+4. In `Store`, add a field named `name` with type `String`, and a field named `owner` with type `String`. Set both of these fields as Ids. Now, specify the entity uses `StorePK` as an Id class.
 
 _Don't forget to generate getters/setters for added fields._
 
