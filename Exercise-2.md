@@ -25,9 +25,13 @@
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Exercise One Get Product'. Verify the resulting JSON contains:
-   "href" : "http://localhost:8080/products/1"
-3. Click on the link 'Exercise One Get Order'. Verify the resulting JSON contains:
-   "href" : "http://localhost:8080/orders/1"
-4. Click on the link 'Exercise One Get Store'. Verify the resulting JSON contains:
-   "name":"Joe's Sports Store","owner":"Joe"
+2. Click on the link 'Exercise Two Get Product'. Verify the resulting JSON contains:
+     "name" : "Basketball",
+     "quantity" : 5,
+3. Click on the link 'Exercise Two Get Order'. Verify the resulting JSON contains:
+     "total" : 19.99,
+     "createDate" : "2012-09-17T22:47:52.690+0000",
+     "quantity" : 0,
+     "version" : 1,
+4. Click on the link 'Exercise Two Get Store'. Verify the resulting JSON contains:
+   "name":"Joe's Sports Store","owner":"Joe","website":"joesports.com","open":"OPEN"
