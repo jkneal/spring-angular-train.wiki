@@ -8,9 +8,17 @@
 
  | Class   |      Field    | Type | Column Name | Nullable? |
  |----------|-------------|----------|----------|:----------:|
- | edu.train.store.Store | id | int | ID | false |
- | edu.train.store.Store | name | String | STORE_NM | true |
- | edu.train.store.Store | open | boolean | OPEN | false |
+ | edu.train.product.Product | name | String | NAME | false |
+ | edu.train.product.Product | quantity | int | QTY | false |
+ | edu.train.store.Store | website | String | WEBSITE | true |
+ | edu.train.store.Order | total | BigDecimal (scale=2, precision=19) | OPEN | true |
+ | edu.train.store.Order | createDate | java.util.Date (temporal=Timestamp) | CREATE_DT | false |
+
+2. In `Order`, add a field named `quantity` of type `int`. This field should not be persisted.
+
+3. In `Order`, add a field named `version` of type `int`. Indicate this field should be used for optimistic locking.
+
+4. In `Store`, create an Enum named `StoreStatus` with values `OPEN` and `CLOSED`. Now create a field named `open` with type `StoreStatus`. Specify that the Enum String value should be persisted.
 
 ## VERIFICATION
 
