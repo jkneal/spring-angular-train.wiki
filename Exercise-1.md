@@ -24,8 +24,11 @@ _Don't forget to generate getters/setters for added fields._
 
 1. Start the training application and go to the app home page
 2. Click on the link 'Exercise One Get Product'. Verify the resulting JSON contains:
+
    "href" : "http://localhost:8080/products/1"
 3. Click on the link 'Exercise One Get Order'. Verify the resulting JSON contains:
+
    "href" : "http://localhost:8080/orders/1"
 4. Click on the link 'Exercise One Get Store'. Verify the resulting JSON contains:
+
    "name":"Joe's Sports Store","owner":"Joe"
