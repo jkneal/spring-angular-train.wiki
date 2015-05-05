@@ -4,7 +4,9 @@
 
 ## INSTRUCTIONS
 
-1. Add the following class fields with the specified column mapping.
+1. In `Store`, `Product`, and `Order`, add the `@Data` annotation. This will allow you to take off any previous getters and setters you have added.
+
+2. Add the following class fields with the specified column mapping.
 
  | Class   |      Field    | Type | Column Name | Nullable? |
  |----------|-------------|----------|----------|:----------:|
@@ -14,11 +16,11 @@
  | edu.train.store.Order | total | BigDecimal (scale=2, precision=19) | OPEN | true |
  | edu.train.store.Order | createDate | java.util.Date (temporal=Timestamp) | CREATE_DT | false |
 
-2. In `Order`, add a field named `quantity` of type `int`. This field should not be persisted.
+3. In `Order`, add a field named `quantity` of type `int`. This field should not be persisted.
 
-3. In `Order`, add a field named `version` of type `int`. Indicate this field should be used for optimistic locking.
+4. In `Order`, add a field named `version` of type `int`. Indicate this field should be used for optimistic locking.
 
-4. In `Store`, create an Enum named `StoreStatus` with values `OPEN` and `CLOSED`. Now create a field named `open` with type `StoreStatus`. Specify that the Enum String value should be persisted.
+5. In `Store`, create an Enum named `StoreStatus` with values `OPEN` and `CLOSED`. Now create a field named `open` with type `StoreStatus`. Specify that the Enum String value should be persisted.
 
 ## VERIFICATION
 
