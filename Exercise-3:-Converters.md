@@ -8,19 +8,19 @@ The Product class needs to have an additional field which indicates whether the 
 
 ## INSTRUCTIONS
 
-# In `Product` add a new `backorderAvailable` property
+1 In `Product` add a new `backorderAvailable` property
 
-# Create a new class in the `edu.train` package named "BooleanToNumberConverter"
+1 Create a new class in the `edu.train` package named "BooleanToNumberConverter"
 
-# Make the new `BooleanToNumberConverter` class implement the AttributeConverter interface using type parameters Boolean and Integer
+1 Make the new `BooleanToNumberConverter` class implement the AttributeConverter interface using type parameters Boolean and Integer
 
-# Since we don't want to apply the converter globally, add the converter directly to the `backorderAvailable` property in the `Product` class
+1 Since we don't want to apply the converter globally, add the converter directly to the `backorderAvailable` property in the `Product` class
 
 
 ## VERIFICATION
 
-1. Start the training application and go to the app home page
-2. Click on the link 'Exercise Two Get Product'. Verify the resulting JSON contains:
+1 Start the training application and go to the app home page
+1 Click on the link 'Exercise Two Get Product'. Verify the resulting JSON contains:
 
      "name" : "Basketball",
      "quantity" : 5,
