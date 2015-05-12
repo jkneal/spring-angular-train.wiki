@@ -8,9 +8,9 @@ The Product class needs to have an additional field which indicates whether the 
 
 ## INSTRUCTIONS
 
-1 In `Product` add a new `backorderAvailable` property
+1. In `Product` add a new `backorderAvailable` property
 
-1 Create a new class in the `edu.train` package named "BooleanToNumberConverter"
+1. Create a new class in the `edu.train` package named "BooleanToNumberConverter"
 
 1 Make the new `BooleanToNumberConverter` class implement the AttributeConverter interface using type parameters Boolean and Integer
 
