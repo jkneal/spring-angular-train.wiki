@@ -1,8 +1,8 @@
-## GOALS
+## Goals
 
 The Product class needs to have an additional field which indicates whether the product can be backordered.  In addition, the field needs to be stored as a string instead of a boolean ('Y' for true and 'N' for false), but should be usable as a boolean in the Java class.
 
-## INSTRUCTIONS
+## Instructions
 
 1. In `Product` add a new `backorderAvailable` property
 
@@ -13,7 +13,7 @@ The Product class needs to have an additional field which indicates whether the 
 1. Since we don't want to apply the converter globally, add the converter directly to the `backorderAvailable` property in the `Product` class
 
 
-## VERIFICATION
+## Verification
 
 1. Start the training application and go to the app home page
 
