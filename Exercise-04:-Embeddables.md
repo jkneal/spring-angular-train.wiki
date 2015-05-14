@@ -1,8 +1,8 @@
-## GOALS
+## Goals
 
 We now need a customer class to keep track of people who purchase our products.  The customer should minimally store a username and the person's first and last name.
 
-## INSTRUCTIONS
+## Instructions
 
 1. Add a new table to hold customers in the schema.xml file with the following constraints:
 
@@ -21,7 +21,7 @@ We now need a customer class to keep track of people who purchase our products. 
 
 1. Map up the id, username, and `Name` properties in the `Customer` class
 
-## VERIFICATION
+## Verification
 
 1. Start the training application and go to the app home page
 
