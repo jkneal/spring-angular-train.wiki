@@ -1,8 +1,8 @@
-> **Exercise 2**
-> 
-> Column Mappings
+## Goals
 
-## INSTRUCTIONS
+Try using Project Lombok to remove some of the boilerplate code we had to add in the previous exercise and see how to use the `@Column` annotation to customize the way data is stored in different columns in the database.
+
+## Instructions
 
 1. In `Store`, `Product`, and `Order`, add the `@Data` annotation. This will allow you to take off any previous getters and setters you have added.
 
