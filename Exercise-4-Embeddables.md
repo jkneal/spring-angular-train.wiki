@@ -1,7 +1,3 @@
-> **Exercise 4**
-> 
-> Embeddables
-
 ## GOALS
 
 We now need a customer class to keep track of people who purchase our products.  The customer should minimally store a username and the person's first and last name.
