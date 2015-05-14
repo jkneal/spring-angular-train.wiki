@@ -6,4 +6,4 @@
 
 * [Exercise 3: Converters](Exercise 3)
 
-* [Exercise 4: Embeddables](Exercise 4)
+* [Exercise 4: Embeddables](Exercise 4%3A Embeddables)
