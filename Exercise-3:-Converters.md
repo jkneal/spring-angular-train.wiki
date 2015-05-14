@@ -1,7 +1,3 @@
-> **Exercise 3**
-> 
-> Converters
-
 ## GOALS
 
 The Product class needs to have an additional field which indicates whether the product can be backordered.  In addition, the field needs to be stored as a string instead of a boolean ('Y' for true and 'N' for false), but should be usable as a boolean in the Java class.
