@@ -1,8 +1,8 @@
-> **Exercise 1**
-> 
-> Entity and Primary Key Mappings
+## Goals
 
-## INSTRUCTIONS
+Set up a few basic entities which map up to existing database tables and practice with a few different varieties of ID column mappings.
+
+## Instructions
 
 1. Within src/main/java, create the following entities that map to the specified table. 
 
@@ -20,7 +20,7 @@
 
 _Don't forget to generate getters/setters for added fields._
 
-## VERIFICATION
+## Verification
 
 1. Start the training application and go to the app home page
 2. Click on the link 'Exercise One Get Product'. Verify the resulting JSON contains:
