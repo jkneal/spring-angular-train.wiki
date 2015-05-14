@@ -4,6 +4,6 @@ Now that we can see how to use the EntityManager to perform operations to save s
 
 ## Instructions
 
-# Create a simple CRUD repository for a Store
+1. Create a simple CRUD repository for a Store
 
 ## Verification
