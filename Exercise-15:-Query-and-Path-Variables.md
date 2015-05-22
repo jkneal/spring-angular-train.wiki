@@ -11,7 +11,7 @@ Learn how to accept request input in controller methods, including query paramet
  | searchProducts | "/inventory/search" | Get |
  | deleteProductById | "/inventory/delete/{id}" | Post |
 
-2. Now for method `searchProducts', add the following method arguments that map to the specified request (query) parameter:
+2. Now for method `searchProducts`, add the following method arguments that map to the specified request (query) parameter:
 
  |      Argument    | Type | Request Parameter |
  |-------------|----------|----------|
@@ -20,7 +20,7 @@ Learn how to accept request input in controller methods, including query paramet
 
 3. For the sortBy argument, configure a default value of 'name' (the default for when a request parameter is not passed)
 
-4. Now for method `deleteProductById', add a method argument that maps to the path variable 'id'
+4. Now for method `deleteProductById`, add a method argument that maps to the path variable 'id'
 
 ## VERIFICATION
 
