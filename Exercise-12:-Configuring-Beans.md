@@ -4,19 +4,20 @@ Learn how to configure beans using discovery and JavaConfig. In addition, learn 
 
 ## Instructions
 
-1. In `Store`, `Product`, and `Order`, add the `@Data` annotation. This will allow you to take off any previous getters and setters you have added.
+1. In `edu.train.transaction`, create a class named `Bank`. Make this a spring component (bean) using bean discovery.
 
-2. Add the following class fields with the specified column mapping.
+2. Add the following class fields with the specified values:
 
- | Class   |      Field    | Type | Column Name | Nullable? |
- |----------|-------------|----------|----------|:----------:|
- | edu.train.product.Product | name | String | NAME | false |
- | edu.train.product.Product | quantity | int | QTY | false |
- | edu.train.store.Store | website | String | WEBSITE | true |
- | edu.train.store.Order | total | BigDecimal (scale=2, precision=19) | OPEN | true |
- | edu.train.store.Order | createDate | java.util.Date (temporal=Timestamp) | CREATE_DT | false |
+ |      Field    | Type | Value |
+ |-------------|----------|----------|
+ | name | String | "First National" |
+ | routingNumber | String | "183492239" |
 
-3. In `Order`, add a field named `quantity` of type `int`. This field should not be persisted.
+3. Add the following method to the Bank class:
+
+    public boolean transfer(BigDecimal amount) {
+      return true;
+    }
 
 4. In `Order`, add a field named `version` of type `int`. Indicate this field should be used for optimistic locking.
 
