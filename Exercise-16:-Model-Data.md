@@ -26,28 +26,36 @@ Learn how to invoke services and populate model data for views.
 1. Start the training application and go to the app home page
 2. Click on the link 'Exercise 16'. Verify you get the result:
 
- >  You invoked controller method:
- >
- >  Search
- >  
- >  Search Term is apples
- >
- >  Sort By is id
+> Joe's Sports Store
 
-3. Click on the link 'Ex 15 Default Sort'. Verify you get the result:
+> joesports.com
 
- >  You invoked controller method:
- >
- >  Search
- >  
- >  Search Term is apples
- >
- >  Sort By is name
+> Products
 
-4. Click on the link 'Ex 15 Delete By Id'. Verify you get the result:
+> Product Id: 1
 
- >  You invoked controller method:
- >
- >  Delete Product By Id
- >
- >  Delete Product Id is 311
+> Product Name: Basketball
+
+> Product Id: 2
+
+> Product Name: Football
+
+> Product Id: 3
+
+> Product Name: Baseball
+
+> Product Id: 4
+
+> Product Name: Softball
+
+> Product Id: 5
+
+> Product Name: Tennisball
+
+> Shopping Options
+
+> Option: In Store
+
+> Option: Online
+
+> Option: Order
