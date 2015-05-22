@@ -1,5 +1,7 @@
 # Training Exercises
 
+## JPA
+
 * [Exercise 01: Entities and Primary Key Mappings](Exercise 01%3A Entities and Primary Key Mappings)
 * [Exercise 02: Column Mappings](Exercise 02%3A Column Mappings)
 * [Exercise 03: Converters](Exercise 03%3A Converters)
