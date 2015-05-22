@@ -27,7 +27,7 @@ Learn how to configure beans using discovery and JavaConfig. In addition, learn 
  | name | "CreditOnline" |
  | authorizeEndpoint | "creditonline.com/authorize" |
 
-5. In `edu.train.SpringTrainApplication`, add a bean named 'jimsCreditCheck'. This bean should be of type `edu.train.transaction.CreditAuthorizer`, and set the following values (note the values can be set using the constructor):
+5. In `edu.train.SpringTrainApplication`, add a bean named 'jimsCreditCheck'. This bean should be of type `edu.train.transaction.CreditAuthorizer`, and set the following values:
 
  |      Field    | Value |
  |-------------|----------|
