@@ -15,12 +15,11 @@ Learn how to configure beans using discovery and JavaConfig. In addition, learn 
 
 3. Add the following method to the Bank class:
 
-```java
+  ```java
     public boolean transfer(BigDecimal amount) {
       return true;
     }
-```
-
+  ```
 4. In `edu.train.SpringTrainApplication`, add a bean named 'creditOnline'. This bean should be of type `edu.train.transaction.CreditAuthorizer`, and set the following values (note the values can be set using the constructor):
 
  |      Field    | Value |
@@ -35,21 +34,20 @@ Learn how to configure beans using discovery and JavaConfig. In addition, learn 
  | name | "JimsCreditCheck" |
  | authorizeEndpoint | "jimscreditcheck.com/authorize" |
 
-5. In `Store`, create an Enum named `StoreStatus` with values `OPEN` and `CLOSED`. Now create a field named `open` with type `StoreStatus`. Specify that the Enum String value should be persisted.
+5. Now in `edu.train.order`, create an implementation of `edu.train.order.OrderService` named 'OrderServiceImpl'.
+
+6. Within OrderServiceImpl, inject the Bank and CreditAuthorizer beans you created earlier using Autowiring. For the CreditAuthorizer dependency, specify you want the bean with name 'creditOnline'.
+
+7. Within the same class, implement the method `completeOrder` with the following code:
+
+  ```java
+    if (creditAuthorizer.isAuthorized(order.getCustomer().getName(), order.getCustomer().getCardNumber())) {
+      return bank.transfer(order.getTotal());
+    }
+    return false;
+  ```
 
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Exercise Two Get Product'. Verify the resulting JSON contains:
-
-     "name" : "Basketball",
-     "quantity" : 5,
-3. Click on the link 'Exercise Two Get Order'. Verify the resulting JSON contains:
-
-     "total" : 19.99,
-     "createDate" : "2012-09-17T22:47:52.690+0000",
-     "quantity" : 0,
-     "version" : 1,
-4. Click on the link 'Exercise Two Get Store'. Verify the resulting JSON contains:
-
-   "name":"Joe's Sports Store","owner":"Joe","website":"joesports.com","open":"OPEN"
+2. Click on the link 'Exercise Twelve'. Verify you get the result: "Order completed successfully!"
