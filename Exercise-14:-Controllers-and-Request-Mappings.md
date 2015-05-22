@@ -4,50 +4,21 @@ Learn how to create controller classes and map controller methods to requests.
 
 ## Instructions
 
-1. In `edu.train.transaction`, create a class named `Bank`. Make this a spring component (bean) using bean discovery.
+1. Make `edu.train.product.InventoryController` a spring controller
 
-2. Add the following class fields with the specified values:
+2. Map InventoryController to the request path "/inventory" (class request mapping)
 
- |      Field    | Type | Value |
+3. Now map the following controller methods to the specified path and Http method:
+
+ |      Method    | Path | Http Method |
  |-------------|----------|----------|
- | name | String | "First National" |
- | routingNumber | String | "183492239" |
-
-3. Add the following method to the Bank class:
-
-  ```java
-    public boolean transfer(BigDecimal amount) {
-      return true;
-    }
-  ```
-4. In `edu.train.SpringTrainApplication`, add a bean named 'creditOnline'. This bean should be of type `edu.train.transaction.CreditAuthorizer`, and set the following values (note the values can be set using the constructor):
-
- |      Field    | Value |
- |-------------|----------|
- | name | "CreditOnline" |
- | authorizeEndpoint | "creditonline.com/authorize" |
-
-5. In `edu.train.SpringTrainApplication`, add a bean named 'jimsCreditCheck'. This bean should be of type `edu.train.transaction.CreditAuthorizer`, and set the following values:
-
- |      Field    | Value |
- |-------------|----------|
- | name | "JimsCreditCheck" |
- | authorizeEndpoint | "jimscreditcheck.com/authorize" |
-
-5. Now in `edu.train.order`, create an implementation of `edu.train.order.OrderService` named 'OrderServiceImpl'.
-
-6. Within OrderServiceImpl, inject the Bank and CreditAuthorizer beans you created earlier. Use Autowiring for getting the dependencies. For the CreditAuthorizer dependency, specify you want the bean with name 'creditOnline'.
-
-7. Within the same class, implement the method `completeOrder` with the following code:
-
-  ```java
-    if (creditAuthorizer.isAuthorized(order.getCustomer().getName(), order.getCustomer().getCardNumber())) {
-      return bank.transfer(order.getTotal());
-    }
-    return false;
-  ```
+ | getAllProducts | "/inventory" | Get |
+ | addProducts | "/inventory/add" | Post |
+ | deleteProduct | "/inventory/delete" | Post |
 
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Exercise Twelve'. Verify you get the result: "Order completed successfully!"
+2. Click on the link 'Ex 14 Get Products'. Verify you get the result: "You invoked controller method: All Products"
+3. Click on the link 'Ex 14 Add Product'. Verify you get the result: "You invoked controller method: Add Product"
+4. Click on the link 'Ex 14 Delete Product'. Verify you get the result: "You invoked controller method: Delete Product"
