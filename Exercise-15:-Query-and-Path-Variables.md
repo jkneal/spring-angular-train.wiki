@@ -27,28 +27,28 @@ Learn how to accept request input in controller methods, including query paramet
 1. Start the training application and go to the app home page
 2. Click on the link 'Ex 15 Search'. Verify you get the result:
 
->  You invoked controller method:
->
->  Search
->  
->  Search Term is apples
->
->  Sort By is id
+ >  You invoked controller method:
+ >
+ >  Search
+ >  
+ >  Search Term is apples
+ >
+ >  Sort By is id
 
 3. Click on the link 'Ex 15 Default Sort'. Verify you get the result:
 
->  You invoked controller method:
->
->  Search
->  
->  Search Term is apples
->
->  Sort By is name
+ >  You invoked controller method:
+ >
+ >  Search
+ >  
+ >  Search Term is apples
+ >
+ >  Sort By is name
 
 4. Click on the link 'Ex 15 Delete By Id'. Verify you get the result:
 
->  You invoked controller method:
->
->  Delete Product By Id
->
->  Delete Product Id is 311
+ >  You invoked controller method:
+ >
+ >  Delete Product By Id
+ >
+ >  Delete Product Id is 311
