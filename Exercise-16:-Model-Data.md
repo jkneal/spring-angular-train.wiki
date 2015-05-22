@@ -1,31 +1,30 @@
 ## Goals
 
-Learn how to accept request input in controller methods, including query parameters and path variables.
+Learn how to invoke services and populate model data for views.
 
 ## Instructions
 
-1. In `edu.train.product.InventoryController`, map the following controller methods to the specified path and Http method:
+1. In `edu.train.shop`, create a new controller class named 'ShopController' that maps to the request path '/shop'
 
- |      Method    | Path | Http Method |
- |-------------|----------|----------|
- | searchProducts | "/inventory/search" | Get |
- | deleteProductById | "/inventory/delete/{id}" | Post |
+2. Now create a method named 'getAllProducts' that maps to '/shop' and accepts Http Get methods. The method return type should be a String
 
-2. Now for method `searchProducts`, add the following method arguments that map to the specified request (query) parameter:
+3. Add a method argument of type `org.springframework.ui.Model` and with name 'model'
 
- |      Argument    | Type | Request Parameter |
- |-------------|----------|----------|
- | searchTerm | String | searchTerm |
- | sortBy | String | sortBy |
+4. Populate the model with the following attributes (note to invoke the repositories you will need to autowire them as dependencies for the controller):
 
-3. For the sortBy argument, configure a default value of 'name' (the default for when a request parameter is not passed)
+ |      Name    | Value |
+ |-------------|----------|
+ | store | Invoke the `edu.train.store.StoreRepository` method `find` with the values: "Joe's Sports Store", "Joe" |
+ | products | Invoke the `edu.train.product.ProductRepository` method `findAll` |
 
-4. Now for method `deleteProductById`, add a method argument that maps to the path variable 'id'
+5. Finally return the String "shop"
+
+6. In the same controller, expose a model attribute named "shoppingOptions". This should be a List with the following values: "In Store", "Online", and "Order"
 
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Ex 15 Search'. Verify you get the result:
+2. Click on the link 'Exercise 16'. Verify you get the result:
 
  >  You invoked controller method:
  >
