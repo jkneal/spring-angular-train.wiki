@@ -6,7 +6,7 @@ Learn how to form different controller method signatures
 
 1. In `edu.train.shop.ShopController`, create a new method named 'getNewsletter' that maps to '/shop/newsletter' and accepts Get Http methods
 
-2. Add the following code to the method body, and adapt the method signature as needed:
+2. Add the following code to the method body, then adapt the method signature as needed:
 
  ```java
     Resource resource = new ClassPathResource("public/newsletter.pdf");
