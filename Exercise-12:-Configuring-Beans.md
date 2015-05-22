@@ -36,7 +36,7 @@ Learn how to configure beans using discovery and JavaConfig. In addition, learn 
 
 5. Now in `edu.train.order`, create an implementation of `edu.train.order.OrderService` named 'OrderServiceImpl'.
 
-6. Within OrderServiceImpl, inject the Bank and CreditAuthorizer beans you created earlier using Autowiring. For the CreditAuthorizer dependency, specify you want the bean with name 'creditOnline'.
+6. Within OrderServiceImpl, inject the Bank and CreditAuthorizer beans you created earlier. Use Autowiring for getting the dependencies. For the CreditAuthorizer dependency, specify you want the bean with name 'creditOnline'.
 
 7. Within the same class, implement the method `completeOrder` with the following code:
 
