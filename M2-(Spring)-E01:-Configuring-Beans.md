@@ -1,6 +1,6 @@
 ## Goals
 
-Try using Project Lombok to remove some of the boilerplate code we had to add in the previous exercise and see how to use the `@Column` annotation to customize the way data is stored in different columns in the database.
+Learn how to configure beans using discovery and JavaConfig. In addition, learn how to fulfill bean dependencies using Autowiring
 
 ## Instructions
 
