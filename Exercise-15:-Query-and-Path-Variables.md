@@ -4,21 +4,51 @@ Learn how to accept request input in controller methods, including query paramet
 
 ## Instructions
 
-1. Make `edu.train.product.InventoryController` a spring controller
-
-2. Map InventoryController to the request path "/inventory" (class request mapping)
-
-3. Now map the following controller methods to the specified path and Http method:
+1. In `edu.train.product.InventoryController`, map the following controller methods to the specified path and Http method:
 
  |      Method    | Path | Http Method |
  |-------------|----------|----------|
- | getAllProducts | "/inventory" | Get |
- | addProducts | "/inventory/add" | Post |
- | deleteProduct | "/inventory/delete" | Post |
+ | searchProducts | "/inventory/search" | Get |
+ | deleteProductById | "/inventory/delete/{id}" | Post |
+
+2. Now for method `searchProducts', add the following method arguments that map to the specified request (query) parameter:
+
+ |      Argument    | Type | Request Parameter |
+ |-------------|----------|----------|
+ | searchTerm | String | searchTerm |
+ | sortBy | String | sortBy |
+
+3. For the sortBy argument, configure a default value of 'name' (the default for when a request parameter is not passed)
+
+4. Now for method `deleteProductById', add a method argument that maps to the path variable 'id'
 
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Ex 14 Get Products'. Verify you get the result: "You invoked controller method: All Products"
-3. Click on the link 'Ex 14 Add Product'. Verify you get the result: "You invoked controller method: Add Product"
-4. Click on the link 'Ex 14 Delete Product'. Verify you get the result: "You invoked controller method: Delete Product"
+2. Click on the link 'Ex 15 Search'. Verify you get the result:
+
+>  You invoked controller method:
+>
+>  Search
+>  
+>  Search Term is apples
+>
+>  Sort By is id
+
+3. Click on the link 'Ex 15 Default Sort'. Verify you get the result:
+
+>  You invoked controller method:
+>
+>  Search
+>  
+>  Search Term is apples
+>
+>  Sort By is name
+
+4. Click on the link 'Ex 15 Delete By Id'. Verify you get the result:
+
+>  You invoked controller method:
+>
+>  Delete Product By Id
+>
+>  Delete Product Id is 311
