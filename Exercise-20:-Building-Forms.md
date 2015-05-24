@@ -48,8 +48,8 @@ Learn how to build forms using Spring and Thymeleaf. Learn how to add items.
 1. Start the training application and go to the app home page
 2. Click on the link 'Exercise 20'. Verify the returned page looks like the following:
 
- [[images/ex19.png]]
+ [[images/ex20.png]]
 
-3. Now go back to the menu and click on the link 'Ex 19 Browsing'. Verify you get the same result as in verification #2, except the text 'Please Login to Shop' does not display
+3. Verify you have five items available in the category select
 
-4. Now go back to the menu and click on the link 'Ex 19 User'. Verify you get the same result as in verification #2, except the text 'Please Login to Shop' does not display and the text 'Welcome thmeks' does display
+4. Now complete each of the fields on the add product page then click 'Add'. Verify you are returned to the shop page and the item you added appears in the products table (should be last item)
