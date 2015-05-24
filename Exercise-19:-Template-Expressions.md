@@ -1,6 +1,6 @@
 ## Goals
 
-Learn how to forward to views and redirect. Learn how to create Thymeleaf templates.
+Learn how to build Spring EL statements. Learn how to create variable expressions in Thymeleaf templates. Finally, learn how to iterate and create conditional statements in Thymeleaf templates.
 
 ## Instructions
 
