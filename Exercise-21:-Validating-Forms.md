@@ -34,10 +34,10 @@ Learn how to create formatters. Learn how to validate forms and display errors.
  | Validation   |      Message Key    |  Message |
  |----------|:-------------:|:-------------:|
  | not null | error.required | Value for {0} is required |
- | size | error.maxSize  | Value for {0} is longer than the maximum allowed length |
+ | size | error.maxSize  | Value for {0} is not the correct length |
  | digits | error.maxDigits | Value for {0} has more digits than the maximum allowed |
 
-5. Af
+5. Now in `edu.train.shop.ShopController`, modify the method `addProduct` to take a second argument of type `org.springframework.validation.BindingResult` and named 'result'. Only save the product and redirect if there are no errors, otherwise return back to the add product view
 
 ## VERIFICATION
 
