@@ -19,7 +19,9 @@ Learn how to create formatters. Learn how to validate forms and display errors.
 
 2. Now register your new formatter (add as a bean)
 
-3. In `edu.train.product.Product`, add the following field validations:
+3. In `src/main/resources/shop/add-product.html`, within the products table, modify the price expression so that it uses the Spring conversion service
+
+4. In `edu.train.product.Product`, add the following field validations:
 
  | Field   |      Validation    |
  |----------|:-------------:|
@@ -27,9 +29,9 @@ Learn how to create formatters. Learn how to validate forms and display errors.
  | name | min size of 1 and max size of 20   |
  | price | max integer digits of 19 and max fractional digits of 2 |
 
-4. In `src/main/resources`, create a new file named 'ValidationMessages.properties'
+5. In `src/main/resources`, create a new file named 'ValidationMessages.properties'
 
-5. Now add the following custom validation messages (for the validations in step 3):
+6. Now add the following custom validation messages (for the validations in step 3):
 
  | Validation   |      Message Key    |  Message |
  |----------|:-------------:|:-------------:|
@@ -37,11 +39,11 @@ Learn how to create formatters. Learn how to validate forms and display errors.
  | size | error.maxSize  | Value for {0} is not the correct length |
  | digits | error.maxDigits | Value for {0} has more digits than the maximum allowed |
 
-5. Now in `edu.train.shop.ShopController`, modify the method `addProduct` to take a second argument of type `org.springframework.validation.BindingResult` and named 'result'. Only save the product and redirect if there are no errors, otherwise return back to the add product view
+7. Now in `edu.train.shop.ShopController`, modify the method `addProduct` to take a second argument of type `org.springframework.validation.BindingResult` and named 'result'. Only save the product and redirect if there are no errors, otherwise return back to the add product view
 
-6. In `src/main/resources/templates/shop/add-product.html', add the CSS class 'error' to the inputs for fields 'name' and 'price' if those fields have errors
+8. In `src/main/resources/templates/shop/add-product.html', add the CSS class 'error' to the inputs for fields 'name' and 'price' if those fields have errors
 
-7. Above the label for the `name` input field, if there are errors display all the error messages in a paragraph. Add the CSS class 'errors' to the paragraph tag
+9. Above the label for the `name` input field, if there are errors display all the error messages in a paragraph. Add the CSS class 'errors' to the paragraph tag
 
 ## VERIFICATION
 
