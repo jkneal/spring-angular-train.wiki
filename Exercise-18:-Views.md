@@ -31,7 +31,17 @@ Learn how to forward to views and redirect. Learn how to create Thymeleaf templa
   </body>
  ```
 
-4. 
+4. Now within the main tag, add a hyperlink for the path '/shop/back'. Display 'Back' for the link text, and add the CSS class 'right'
+
+5. After the link you created in step 4, add a blockquote. The blockquote should display the external message with key 'msgs.todaysSales', and default to the text "Today's Sales" (for natural templating). Finally add the CSS classes 'red-text' and 'text-lighten-1'
+
+6. In `src/main/resources' create a new file named 'messages.properties'
+
+7. In messages.properties, add a message with key 'msgs.todaysSales' and value "50% Off All Items!"
+
+8. In `edu.train.shop.ShopController`, change the method `getAllProducts` to return the logical view name for the view you created in step 2
+
+9. In the same controller, add a new method named 'back' that maps to the request path '/shop/back' and accepts Http Get methods. Within this method, redirect to the path "/"
 
 ## VERIFICATION
 
