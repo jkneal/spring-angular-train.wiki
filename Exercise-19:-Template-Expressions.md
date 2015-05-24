@@ -5,10 +5,10 @@ Learn how to build Spring EL statements. Learn how to create variable expression
 ## Instructions
 
 1. In `src/main/resources/templates/shop/index.html`, after the blockquote create a section (using the HTML `section` tag) with the following content:
-* An h4 header that displays the `name` property of store (in the model)
-* A paragraph that displays the `address.fullAddress` property of store
-* A paragraph that displays the text 'Owned by ', following by the `owner` property of store. Also make the owner display in uppercase
-* A paragraph that contains a span with CSS classes 'highlight' and 'badge'. The span should display the text 'Open' if the store's `open` is 'OPEN', otherwise display the text 'Closed'. Do this using the elvis operator 
+ * An h4 header that displays the `name` property of store (in the model)
+ * A paragraph that displays the `address.fullAddress` property of store
+ * A paragraph that displays the text 'Owned by ', following by the `owner` property of store. Also make the owner display in uppercase
+ * A paragraph that contains a span with CSS classes 'highlight' and 'badge'. The span should display the text 'Open' if the store's `open` is 'OPEN', otherwise display the text 'Closed'. Do this using the elvis operator 
 
 2. Now in `src/main/resources/templates/shop`, create a new file named 'index.html'
 
