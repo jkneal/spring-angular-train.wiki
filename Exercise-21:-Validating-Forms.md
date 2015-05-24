@@ -48,4 +48,8 @@ Learn how to create formatters. Learn how to validate forms and display errors.
 1. Start the training application and go to the app home page
 2. Click on the link 'Ex 21 Formatter'. Verify all the prices in the products table are formatted as currencies (should have '$')
 
-3. Now go back to the menu and click on the link 'Ex 21 Validate'. Now click 'Add' without entering any data. Verify the product name and price fields are highlighted with a red border. Also verify the messages "Value for price is required" and "Value for name is longer than the maximum allowed length" display above the name field
+3. Now go back to the menu and click on the link 'Ex 21 Validate'. Now click 'Add' without entering any data. Verify the product name and price fields are highlighted with a red border. Also verify the messages "Value for price is required" and "Value for name is not the correct length" display above the name field
+
+4. Now enter a value for the name field, and enter 19.998 for the price. Verify the price field is highlighted, and the message "Value for price has more digits than the maximum allowed" displays
+
+5. Finally enter a name, and '19.99' for the price. Verify the product is added successfully and you are returned to the shop page
