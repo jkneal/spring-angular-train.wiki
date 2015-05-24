@@ -39,7 +39,7 @@ Learn how to create formatters. Learn how to validate forms and display errors.
  | size | error.maxSize  | Value for {0} is not the correct length |
  | digits | error.maxDigits | Value for {0} has more digits than the maximum allowed |
 
-7. Now in `edu.train.shop.ShopController`, modify the method `addProduct` to take a second argument of type `org.springframework.validation.BindingResult` and named 'result'. Only save the product and redirect if there are no errors, otherwise return back to the add product view
+7. Now in `edu.train.shop.ShopController`, modify the method `addProduct` to take a second argument of type `org.springframework.validation.BindingResult` and named 'result'. Indicate that the product argument should be validated. Only save the product and redirect if there are no errors, otherwise return back to the add product view
 
 8. In `src/main/resources/templates/shop/add-product.html', add the CSS class 'error' to the inputs for fields 'name' and 'price' if those fields have errors
 
