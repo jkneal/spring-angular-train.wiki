@@ -4,15 +4,20 @@ Learn how to create formatters. Learn how to validate forms and display errors.
 
 ## Instructions
 
-1. In `src/main/resources/templates/shop/index.html`, after the blockquote create a section (using the HTML `section` tag) with the following content:
- * An h4 header that displays the `name` property of store (in the model)
- * A paragraph that displays the `address.fullAddress` property of store
- * A paragraph that displays the text 'Owned by ', following by the `owner` property of store. Also make the owner display in uppercase
- * A paragraph that contains a span with CSS classes 'highlight' and 'badge'. The span should display the text 'Open' if the store's `open` is 'OPEN', otherwise display the text 'Closed'. Do this using the elvis operator 
+1. In `edu.train.shop`, create a new formatter named 'CurrencyFormatter' that formats BigDecimal. For implementing the formatting, use the Java NumberFormat utility defined as follows:
 
-2. Now after the section you created in step 1, add another section. Within this section add the following content:
- * An h4 header with text 'Products'
- * A table with 4 columns. The column headers should be 'Name', 'Description', 'Category', and 'Price'. For the rows iterate through the model list property `products`, and the display the properties `name`, `description`, `category`, and `price`
+  ```java
+    protected NumberFormat getNumberFormat(Locale locale) {
+    DecimalFormat format = (DecimalFormat) NumberFormat.getCurrencyInstance(locale);
+    format.setParseBigDecimal(true);
+    format.setMaximumFractionDigits(2);
+    format.setMinimumFractionDigits(2);
+    format.setCurrency(Currency.getInstance("USD"));
+    return format;
+  }
+  ```
+
+2. Now register your new formatter (add as a bean)
 
 3. Again in index.html, wrap the hyperlink with text 'Back' in a div. Move the CSS class 'right' from the a tag to the div, and add the CSS class 'right-align'. When you are done you should have this:
 
