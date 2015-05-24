@@ -37,14 +37,16 @@ Learn how to build forms using Spring and Thymeleaf. Learn how to add items.
  * After the select, add an input of type 'number' that points to the field `price`. Before the input, add a label with the text 'Product Price'
  * Finally add a paragraph tag. Within the paragraph, add a button tag with type 'submit' and CSS class 'btn'. For the button text use 'Add'
 
-4. Within this div and before the hyperlink, add a div with the text 'Please Login to Shop'. Only display this div if the request attribute named 'userSession' is null and the model property 'browsing' is not true
+4. Now open `edu.train.shop.ShopController`. Add a method named 'getAddProduct' that maps to the path '/add' and accepts Http Get methods. The method should accept an argument with name 'model' and type `org.springframework.ui.Model`. Add a new edu.train.product.Product instance as a model attribute with name 'newProduct'. Finally, return the logical view for the html file you created in step 1
 
-5. After the div you created in step 4, add a second div. This div should contain a span tag that displays the text 'Welcome ' followed by the value for the 'userName' property of the object stored in the request attribute 'userSesson'. Only display the div if the request attribute named 'userSession' is not null
+5. In the same controller, add a method named 'addProduct' that maps to the path '/add' and accepts Http Post methods. The method should accept an argument with name 'newProduct' and type `edu.train.product.Product`. Save the product argument using the `productRepository'. Finally, redirect to the path '/shop'
+
+6. Again in the ShopController, add a method that will populate the model attribute 'categories' by invoking the `edu.train.category.CategoryRepository` method 'findAll'
 
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Ex 19'. Verify the returned page looks like the following:
+2. Click on the link 'Exercise 20'. Verify the returned page looks like the following:
 
  [[images/ex19.png]]
 
