@@ -39,13 +39,13 @@ Learn how to create formatters. Learn how to validate forms and display errors.
 
 5. Now in `edu.train.shop.ShopController`, modify the method `addProduct` to take a second argument of type `org.springframework.validation.BindingResult` and named 'result'. Only save the product and redirect if there are no errors, otherwise return back to the add product view
 
+6. In `src/main/resources/templates/shop/add-product.html', add the CSS class 'error' to the inputs for fields 'name' and 'price' if those fields have errors
+
+7. Above the label for the `name` input field, if there are errors display all the error messages in a paragraph. Add the CSS class 'errors' to the paragraph tag
+
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Ex 19'. Verify the returned page looks like the following:
+2. Click on the link 'Ex 21 Formatter'. Verify all the prices in the products table are formatted as currencies (should have '$')
 
- [[images/ex19.png]]
-
-3. Now go back to the menu and click on the link 'Ex 19 Browsing'. Verify you get the same result as in verification #2, except the text 'Please Login to Shop' does not display
-
-4. Now go back to the menu and click on the link 'Ex 19 User'. Verify you get the same result as in verification #2, except the text 'Please Login to Shop' does not display and the text 'Welcome thmeks' does display
+3. Now go back to the menu and click on the link 'Ex 21 Validate'. Now click 'Add' without entering any data. Verify the product name and price fields are highlighted with a red border. Also verify the messages "Value for price is required" and "Value for name is longer than the maximum allowed length" display above the name field
