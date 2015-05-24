@@ -46,4 +46,7 @@ Learn how to forward to views and redirect. Learn how to create Thymeleaf templa
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Exercise 17'. Verify a PDF with newsletter content is returned
+2. Click on the link 'Exercise 18'. Verify the returned page looks like the following:
+
+
+3. Not click the link with text 'Back', and verify you are returned to the app home page (menu)
