@@ -31,7 +31,7 @@ Learn how to build Spring EL statements. Learn how to create variable expression
 1. Start the training application and go to the app home page
 2. Click on the link 'Ex 19'. Verify the returned page looks like the following:
 
-[[images/ex18.png]]
+[[images/ex19.png]]
 
 3. Now go back to the menu and click on the link 'Ex 19 Browsing'. Verify you get the same result as in verification #2, except the text 'Please Login to Shop' does not display
 
