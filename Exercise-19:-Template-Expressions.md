@@ -10,42 +10,21 @@ Learn how to build Spring EL statements. Learn how to create variable expression
  * A paragraph that displays the text 'Owned by ', following by the `owner` property of store. Also make the owner display in uppercase
  * A paragraph that contains a span with CSS classes 'highlight' and 'badge'. The span should display the text 'Open' if the store's `open` is 'OPEN', otherwise display the text 'Closed'. Do this using the elvis operator 
 
-2. Now in `src/main/resources/templates/shop`, create a new file named 'index.html'
+2. Now after the section you created in step 1, add another section. Within this section add the following content:
+ * An h4 header with text 'Products'
+ * A table with 4 columns. The column headers should be 'Name', 'Description', 'Category', and 'Price'. For the rows iterate through the model list property `products`, and the display the properties `name`, `description`, `category`, and `price`
 
-3. In index.html, add the standard HTML 5 doctype, followed by the html tag that imports thymeleaf into the 'th' namespace
+3. Again in index.html, wrap the hyperlink with text 'Back' in a div. Move the CSS class 'right' from the a tag to the div, and add the CSS class 'right-align'. When you are done you should have this:
 
-4. Next add the following content to index.html:
+  ```html
+       <div class="right right-align">
+        <a th:href="@{/shop/back}">Back</a>
+      </div>
+  ```
 
- ```html
-  <head th:replace="home :: head">
-  </head>
-  
-  <body>
-    <header th:replace="home :: header">
-    </header>
-    
-    <main class="container">
-    </main>
-    
-    <footer th:replace="home :: footer">
-    </footer>
-    
-    <div th:replace="home :: scripts">
-    </div>
-  </body>
- ```
+4. Within this div and before the hyperlink, add a div with the text 'Please Login to Shop'. Only display this div if the request attribute named 'userSession' is null and the model property 'browsing' is not true
 
-4. Now within the main tag, add a hyperlink for the path '/shop/back'. Display 'Back' for the link text, and add the CSS class 'right'
-
-5. After the link you created in step 4, add a blockquote. The blockquote should display the external message with key 'msgs.todaysSales', and default to the text "Today's Sales" (for natural templating). Finally add the CSS classes 'red-text' and 'text-lighten-1'
-
-6. In `src/main/resources` create a new file named 'messages.properties'
-
-7. In messages.properties, add a message with key 'msgs.todaysSales' and value "50% Off All Items!"
-
-8. In `edu.train.shop.ShopController`, change the method `getAllProducts` to return the logical view name for the view you created in step 2
-
-9. In the same controller, add a new method named 'back' that maps to the request path '/shop/back' and accepts Http Get methods. Within this method, redirect to the path "/"
+5. After the div you created in step 4, add a second div. This div should contain a span tag that displays the text 'Welcome ' followed by the value for the 'userName' property of the object stored in the request attribute 'userSesson'. Only display the div if the request attribute named 'userSession' is not null
 
 ## VERIFICATION
 
