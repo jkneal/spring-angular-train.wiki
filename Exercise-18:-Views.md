@@ -48,5 +48,6 @@ Learn how to forward to views and redirect. Learn how to create Thymeleaf templa
 1. Start the training application and go to the app home page
 2. Click on the link 'Exercise 18'. Verify the returned page looks like the following:
 
+[[images/ex18.tiff]]
 
 3. Not click the link with text 'Back', and verify you are returned to the app home page (menu)
