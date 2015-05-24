@@ -19,17 +19,25 @@ Learn how to create formatters. Learn how to validate forms and display errors.
 
 2. Now register your new formatter (add as a bean)
 
-3. Again in index.html, wrap the hyperlink with text 'Back' in a div. Move the CSS class 'right' from the a tag to the div, and add the CSS class 'right-align'. When you are done you should have this:
+3. In `edu.train.product.Product`, add the following field validations:
 
-  ```html
-       <div class="right right-align">
-        <a th:href="@{/shop/back}">Back</a>
-      </div>
-  ```
+ | Field   |      Validation    |
+ |----------|:-------------:|
+ | price | not null |
+ | name | min size of 1 and max size of 20   |
+ | price | max integer digits of 19 and max fractional digits of 2 |
 
-4. Within this div and before the hyperlink, add a div with the text 'Please Login to Shop'. Only display this div if the request attribute named 'userSession' is null and the model property 'browsing' is not true
+4. In `src/main/resources`, create a new file named 'ValidationMessages.properties'
 
-5. After the div you created in step 4, add a second div. This div should contain a span tag that displays the text 'Welcome ' followed by the value for the 'userName' property of the object stored in the request attribute 'userSesson'. Only display the div if the request attribute named 'userSession' is not null
+5. Now add the following custom validation messages (for the validations in step 3):
+
+ | Validation   |      Message Key    |  Message |
+ |----------|:-------------:|:-------------:|
+ | not null | error.required | Value for {0} is required |
+ | size | error.maxSize  | Value for {0} is longer than the maximum allowed length |
+ | digits | error.maxDigits | Value for {0} has more digits than the maximum allowed |
+
+5. Af
 
 ## VERIFICATION
 
