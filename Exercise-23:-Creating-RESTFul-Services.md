@@ -13,7 +13,7 @@ Learn the basics of RESTFul services and how to create them using Spring MVC
     List<Product> findByNameMatching(String name, Sort sort);
   ```
 
-3. Now we are going to refactor the controller `edu.train.product.InventoryController` to be a rest controller. To implement the methods use `productRepository`. Also make the following adjustments:
+3. Now refactor the controller `edu.train.product.InventoryController` to be a rest controller. To implement the methods use `productRepository`. Also make the following adjustments:
   * Remove the method deleteProduct
   * `addProducts` should accept Http Put methods, and after adding the product return all products
   * `searchProducts' should invoke the method `productRepository.findByNameMatching`
