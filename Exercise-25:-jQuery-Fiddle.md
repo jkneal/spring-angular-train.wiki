@@ -34,4 +34,4 @@ Learn how to use jQuery selectors and methods
   * An alert appears with the text 'Basketballs are $18.80 today!'
 3. Next verify your screen looks like the following:
 
-  
+   [[images/ex25.png]]
