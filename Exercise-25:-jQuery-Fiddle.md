@@ -27,5 +27,11 @@ Learn how to use jQuery selectors and methods
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Exercise 26'
-3. Now click the button 'Run Order Tests'. Verify you see an alert displaying the message "Order completed successfully!". If there are errors, you will see other alerts with the error message
+2. Click on the link 'Exercise 26' and verify the following:
+  * An alert appears with the text 'Joe's Sports Store'
+  * An alert appears with the text '2'
+  * An alert appears with the text '5'
+  * An alert appears with the text 'Basketballs are $18.80 today!'
+3. Next verify your screen looks like the following:
+
+  
