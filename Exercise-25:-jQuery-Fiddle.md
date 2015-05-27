@@ -35,3 +35,5 @@ Learn how to use jQuery selectors and methods
 3. Next verify your screen looks like the following:
 
    [[images/ex25.png]]
+
+4. Now click on the link (header) with text 'Products'. Verify the product table is hidden. Now click the link again and verify it is shown
