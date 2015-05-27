@@ -13,3 +13,7 @@
 * [Exercise 09: Entity Listeners](Exercise 09%3A Entity Listeners)
 * [Exercise 10: Entity Validation](Exercise 10%3A Entity Validation)
 * [Exercise 11: JPQL](Exercise 11%3A JPQL)
+
+## Spring
+
+* [Exercise 12: Configuring Beans](Exercise 12: Configuring Beans)
