@@ -16,4 +16,4 @@
 
 ## Spring
 
-* [Exercise 12: Configuring Beans](Exercise 12: Configuring Beans)
+* [Exercise 12: Configuring Beans](Exercise 12%3A Configuring Beans)
