@@ -33,6 +33,7 @@
 
 * [Exercise 25: JavaScript](Exercise 25%3A JavaScript)
 * [Exercise 26: jQuery Fiddle](Exercise 26%3A jQuery Fiddle)
+* [Exercise 27: jQuery Plugins](Exercise 27%3A jQuery Plugins)
 
 ## AngularJS
 
