@@ -17,3 +17,19 @@
 ## Spring
 
 * [Exercise 12: Configuring Beans](Exercise 12%3A Configuring Beans)
+* [Exercise 14: Controllers and Request Mappings](Exercise 14%3A Controllers and Request Mappings)
+* [Exercise 15: Query and Path Variables](Exercise 15%3A Query and Path Variables)
+* [Exercise 16: Model Data](Exercise 16%3A Model Data)
+* [Exercise 17: Controller Methods](Exercise 17%3A Controller Methods)
+* [Exercise 18: Views](Exercise 18%3A Views)
+* [Exercise 19: Template Expressions](Exercise 19%3A Template Expressions)
+* [Exercise 20: Building Forms](Exercise 20%3A Building Forms)
+* [Exercise 21: Validating Forms](Exercise 21%3A Validating Forms)
+* [Exercise 22: Creating Interceptors](Exercise 22%3A Creating Interceptors)
+* [Exercise 23: Creating RESTFul Services](Exercise 23%3A Creating RESTFul Services)
+* [Exercise 24: Handling Exceptions](Exercise 24%3A Handling Exceptions)
+
+## JavaScript/jQuery
+
+* [Exercise 25: JavaScript](Exercise 25%3A JavaScript)
+* [Exercise 26: jQuery Fiddle](Exercise 26%3A jQuery Fiddle)
