@@ -36,5 +36,7 @@ Learn how to use jQuery plugins
 1. Start the training application and go to the app home page
 2. Click on the link 'Exercise 27' and verify your screen looks like the following:
 
+   [[images/ex27.png]]
+
 3. Now click the tabs and verify the content adjusts (between display the information and products)
 4. Now click the button with text 'View Hours'. Verify a modal dialog appears with the content we added above and the 'Got It!' button in the footer. Verify if you click outside of the modal dialog the dialog remains open
