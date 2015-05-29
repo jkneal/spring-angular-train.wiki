@@ -29,8 +29,12 @@ Learn how to use jQuery plugins
   <a id="hoursModalTrigger" href="#" class="btn-flat">View Hours</a>
   ```
   * Now open `src/main/resources/public/scripts/shop.js`. Clear the existing code in the document ready handler. Then add a click handler for the element with id 'hoursModalTrigger' that will open the dialog just created. Also specify that the dialog should not be dismissible
+3. In index.html, remove the link that is currently on the header with text 'Products'
 
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Exercise 27' and verify the following:
+2. Click on the link 'Exercise 27' and verify your screen looks like the following:
+
+3. Now click the tabs and verify the content adjusts (between display the information and products)
+4. Now click the button with text 'View Hours'. Verify a modal dialog appears with the content we added above and the 'Got It!' button in the footer. Verify if you click outside of the modal dialog the dialog remains open
