@@ -19,12 +19,10 @@ Learn how to use built in services and create custom services
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Angular Exercises', verify the page looks like the following:
-
-   [[images/ex31.jpg]]
-
-3. Verify the ‘Select Category’ drop down has the option ‘Game Balls’
-4. Now add additional products with different categories. As the products are added, verify the new category appears in the ‘Select Category’ select
-5. Now select different categories from ‘Select Category’ and verify the products table only displays the products that have that category
-6. Enter search terms in ‘Search Products’ and verify the products list is filtered to match your criteria (for ex., typing ‘IU’ should only show one record)
-7. As the products list is filtered, verify the products header correctly reflects the number of items being displayed
+2. Click on the link 'Angular Exercises'
+3. Verify two products are listed in the products table
+4. Check the server console (command prompt) and verify the message ‘getting all products on server’ appears. Likewise check the browser console for the message ‘retrieving all products’
+5. Add a new product and verify the product appears in the products table and the successful message is displayed
+6. Check the server console (command prompt) and verify the message ‘add new product on server: …’ appears. Likewise check the browser console for the message ‘adding product …’
+7. Delete a product from the products table and verify it is removed
+8. Check the server console (command prompt) and verify the message ‘deleting product on server with index: …’ appears. Likewise check the browser console for the message
