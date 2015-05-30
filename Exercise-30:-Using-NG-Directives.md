@@ -44,4 +44,9 @@ Learn how to use the core (ng) directives
 1. Start the training application and go to the app home page
 2. Click on the link 'Angular Exercises', verify the page looks like the following:
 
-   [[images/ex29.jpg]]
+   [[images/ex30.jpg]]
+
+3. Click the ‘close’ link and verify the status changes to ‘Closed’, and the products are not displayed, then click the ‘open’ link and verify the status changes back to ‘Open’, and the products are displayed again
+4. In the ‘Add Product’ section, add some new products and verify they appear in the table above, also verify the success alert is displayed
+5. In the ‘Products’ listing, verify the header correctly reflects the number of products in the table
+6. In the same section, click the delete button for some rows and verify the product is removed
