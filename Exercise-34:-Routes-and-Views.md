@@ -4,38 +4,26 @@ Learn how to create routes
 
 ## Instructions
 
-1. In `angular/client`, create the directories 'components/cart'
-2. In the cart directory, create a new file named cart-service.js
-3. In cart-service.js, create a new service named ‘CartService’. The service should take the service ‘$rootScope’ as a dependency
-4. Within this service, initialize a variable named ‘items’ to an empty array. Then expose the following service methods:
-  * addToCart – Take an object as an argument. If the argument is defined, set a property on the object named ‘inCart’ to true. Next add the object to the items array. Finally, broadcast an event on the root scope named ‘cartItemAdded’, and pass the items variable as an argument
-  * inCart – Take an object as an argument. If the argument is defined and has a property named ‘inCart’, and the value of this property is true, return true from this method. Otherwise, return false
- * getItems – This method should take no arguments, and simply return the items array
-5. Next in the cart directory, create a new file named cart.js
-6. In cart.js, create a new directive named ‘cart’ associated with the ‘storeApp’ module
-7. Restrict the directive so it can only be used as an element name
-8. Set the ‘replace’ property on the directive definition object to true. This will replace the initial element containing the directive with the template (instead of replacing the element’s content)
-9. Make the directive have isolate scope. Add an attribute with name ‘checkoutPath’ that binds to the same scope property and accepts an expression for the attribute value
-10. Set the template URL for the directive as ‘components/cart/cart.html’
-11. Now add a directive controller that takes ‘$scope’ as a dependency. The controller should do the following:
-  * Initialize two scope properties ‘count’ and ‘total’ to 0
-  * A function (not a scope behavior) named ‘updateTotals’. The function should take an event object as the first parameter, and an array as the second parameter. Iterate through the array and calculate the $scope count and total properties. For the total, assume all array items have a property named ‘price’
- * Finally, specify the ‘updateTotals’ function should be invoked (a listener) when the ‘cartItemAdded’ event occurs
-12. Back in the cart directory, create a new file named cart.html
-13. Add the content below to cart.html. After the text ‘Cart’, write out the $scope ‘count’ property in ‘()’ and then the $scope ‘total’ property formatted as a currency. For the button, set the href to be the value of the $scope property ‘checkoutPath’. Only show the button if this property has a value
+1. In the directory partials, create a new file named home.html
+2. Move the cart tag and div with ngInclude from products.html to home.html. After the cart tag in home.html, add a ‘<br/>’ (quick fix for a styling issue)
+3. Now in the same directory create a file named add-product.html
+4. Grab the content from products.html starting with the h2 ‘Add Product’ header and move to add-product.html
+5. After the ‘add’ button, create a link with text ‘<- back’ that navigates to ‘#/home’
+6. Again in the partials directory, create a file named checkout.html. In this file add the following content:
 
     ```html
-    <div class="label label-default">
-      <h4>
-        Cart
-       <a class="btn btn-success">checkout</a>
-      </h4>
+    <div class="alert alert-success">
+      Thank you for your order! <a ng-href="#/home"><- back</a>
     </div>
     ```
 
-14. In app.html, after the ‘close’ and ‘open’ links, invoke the directive. Specify the ‘checkoutPath’ as ‘#/checkout’. Also, add the CSS class ‘pull-right’
-15. Modify the controller ‘storeCrtl’ (in store-controller.js) to take ‘CartService’ as a dependency. Expose the cart service ‘addToCart’ and ‘inCart’ methods as scope behaviors (with the same name)
-16. Finally in products.html, add another button with class ‘btn btn-sm’ after the ‘remove’ button in the products table. Give the button the text ‘add to cart’. When the button is clicked, invoke the behavior ‘addToCart’ and pass the product (from the ngRepeat). Also, hide the button if the product is currently in the cart (use the behavior ‘inCart’)
+7. Now in product.html, after the table add a link with text ‘add new product’ that will navigate to ‘#/add’
+8. In app.js, add a config function to the ‘storeApp’ module. The config function should take $routeProvider as a dependency
+9. Now configure the following three routes (‘path’ – ‘template’):
+  * ‘/home’ – ‘partials/home.html’
+  * ‘/add’ – ‘partials/add-product.html’
+  * ‘/checkout’ – ‘partials/checkout.html’
+10. If none of the routes are matched, default to the route with path ‘/home’
 
 ## VERIFICATION
 
