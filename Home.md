@@ -37,4 +37,11 @@
 
 ## AngularJS
 
-* [All Exercises](https://iu.box.com/s/w1gvlr0sntgr4n7yargz)
+* [Exercise 28: Creating Modules and Controllers](Exercise 28%3A Creating Modules and Controllers)
+* [Exercise 29: Using Scope and Bindings](Exercise 29%3A Using Scope and Bindings)
+* [Exercise 30: Using NG Directives](Exercise 30%3A Using NG Directives)
+* [Exercise 31: Using Filters](Exercise 31%3A Using Filters)
+* [Exercise 32: Services](Exercise 32%3A Services)
+* [Exercise 33: Custom Directives](Exercise 33%3A  Custom Directives)
+* [Exercise 34: Routes and Views](Exercise 34%3A Routes and Views)
+* [Exercise 35: Angular Hack!](Exercise 35%3A Angular Hack!)
