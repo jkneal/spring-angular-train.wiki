@@ -40,10 +40,6 @@ Learn how to build custom directives
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Angular Exercises'
-3. Verify two products are listed in the products table
-4. Check the server console (command prompt) and verify the message ‘getting all products on server’ appears. Likewise check the browser console for the message ‘retrieving all products’
-5. Add a new product and verify the product appears in the products table and the successful message is displayed
-6. Check the server console (command prompt) and verify the message ‘add new product on server: …’ appears. Likewise check the browser console for the message ‘adding product …’
-7. Delete a product from the products table and verify it is removed
-8. Check the server console (command prompt) and verify the message ‘deleting product on server with index: …’ appears. Likewise check the browser console for the message
+2. Click on the link 'Angular Exercises', and verify your screen
+
+3. Now click the ‘add to cart’ button for some of the records (including some you create). Verify the cart count and total are incremented correctly, and the ‘add to cart’ button is hidden
