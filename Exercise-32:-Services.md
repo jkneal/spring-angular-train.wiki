@@ -4,14 +4,14 @@ Learn how to use built in services and create custom services
 
 ## Instructions
 
-1. In app.js, create a constant with name ‘ProductServiceUrl’ and value 'http://localhost:3000/products' within the ‘storeApp’ module
-2. In client/scripts, create a new directory named services
+1. In app.js, create a constant with name ‘ProductServiceUrl’ and value 'http://localhost:8080/inventory' within the ‘storeApp’ module
+2. In `angular/scripts`, create a new directory named 'services'
 3. In the services directory, create a new file named product-services.js
 4. In product-services.js, create a new service named ‘ProductService’ that belongs to the ‘storeApp’ module. The service should take the following services as arguments: '$http', '$log', 'ProductServiceUrl'
 5. In the product service, add the following methods:
   * getAllProducts() – first log the string ‘retrieving all products’, then using the $http get method invoke the URL given by ProductServiceUrl to return all products on the server (return the promise object from the $http get call)
-  * addProduct(product) – first log the string ‘adding product ‘ followed by JSON.stringify(product), then using the $http post method invoke the URL given by ProductServiceUrl and pass the product as post data. Return the promise object from the $http post call
-  * removeProduct(index) – first log the string 'removing product with index ' followed by index (the argument), then using the $http post method invoke the URL given by ProductServiceUrl + ‘/remove’ and pass an object with key ‘index’ and value index (the argument) as post data. Return the promise object from the $http post call
+  * addProduct(product) – first log the string ‘adding product ‘ followed by JSON.stringify(product), then using the $http put method invoke the URL given by ProductServiceUrl + '/add'. Pass the product as put data. Return the promise object from the $http post call
+  * removeProduct(id) – first log the string 'removing product with id ' followed by id (the argument). Then using the $http delete method invoke the URL given by ProductServiceUrl + ‘/’ + id (argument). Return the promise object from the $http post call
 6. In store-controller.js, initialize the ‘products’ scope property by invoking the product service’s ‘getAllProducts’ method
 7. Next, modify the scope method ‘addProduct’ to invoke the product service’s ‘addProduct’ method (create a new product from the arguments to pass to the service method). If the call is successful, update the scope ‘products’ property from the return data and set the scope property ‘productAdded’ to true
 8. Finally, modify the scope method ‘removeProduct’ to invoke the product service’s ‘removeProduct’ method (passing the index argument). If the call is successful, update the scope ‘products’ property from the return data
