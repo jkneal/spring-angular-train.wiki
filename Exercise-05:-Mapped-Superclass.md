@@ -4,15 +4,15 @@ Now that we have several objects with similar mappings for their ID columns, let
 
 ## Instructions
 
-1.  Create new superclass
+1. Create new superclass named `BusinessObject`
 
 1. Make product, order, store and customer all extend the shared superclass
 
-1. Add id property using an identity strategy
+1. Add an id property using an identity strategy to the `BusinessObject` class
 
-1. Attribute override for the order and store classes since they have custom identifiers
+1. The order and store classes both use custom ID fields so use attribute overrides to set those up appropriately
 
-1. Remove ID property from product and customer classes
+1. Remove the ID property from product and customer classes and all relevant annotations
 
 ## Verification
 
