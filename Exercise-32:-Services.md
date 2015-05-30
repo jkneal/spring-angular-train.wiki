@@ -4,23 +4,17 @@ Learn how to use built in services and create custom services
 
 ## Instructions
 
-1. In `partials/products.html`, add the following:
-  * In the product table, use a currency filter for displaying the product price
-  * After the `h2` ‘Products’ header, add the content below. Make the first input bind to model property ‘productSearch’, and the select bind to model property ‘selectedCategory’. Next, specify `ngOptions` for the `select `that will apply a filter named ‘categories’ to the scope ‘products’ array. Finally select each category for the options (format is ‘label for value in array | filter’)
-
-     ```html
-    <div class="col-md-3 col-md-offset-9 well">
-      <label>Search Products</label><input class="form-control"/>
-      <label>Select Category</label>
-      <select class="form-control">
-        <option value="">-- select category --</option>
-      </select>
-    </div>
-    ```
-
-  * Now modify the `ngRepeat` directive that iterates over the products and creates rows to include two filters. Both will use the built in ‘filter’ filter. The first should pass ‘selectedCategory’ as an argument, and the second should pass ‘productSearch’
-  * In the `h2` ‘Products’ header, change to display the length of the filtered products (hint: in the ngRepeat you can assign the filtered array to a scope variable with ‘value in filteredProperty = (property : filter1 | filter2 | …)’)
-2. In app.js, add a filter named ‘categories’ to the ‘storeApp’ module. Implement the filter to return an array of distinct category values from the products
+1. In app.js, create a constant with name ‘ProductServiceUrl’ and value 'http://localhost:3000/products' within the ‘storeApp’ module
+2. In client/scripts, create a new directory named services
+3. In the services directory, create a new file named product-services.js
+4. In product-services.js, create a new service named ‘ProductService’ that belongs to the ‘storeApp’ module. The service should take the following services as arguments: '$http', '$log', 'ProductServiceUrl'
+5. In the product service, add the following methods:
+  * getAllProducts() – first log the string ‘retrieving all products’, then using the $http get method invoke the URL given by ProductServiceUrl to return all products on the server (return the promise object from the $http get call)
+  * addProduct(product) – first log the string ‘adding product ‘ followed by JSON.stringify(product), then using the $http post method invoke the URL given by ProductServiceUrl and pass the product as post data. Return the promise object from the $http post call
+  * removeProduct(index) – first log the string 'removing product with index ' followed by index (the argument), then using the $http post method invoke the URL given by ProductServiceUrl + ‘/remove’ and pass an object with key ‘index’ and value index (the argument) as post data. Return the promise object from the $http post call
+6. In store-controller.js, initialize the ‘products’ scope property by invoking the product service’s ‘getAllProducts’ method
+7. Next, modify the scope method ‘addProduct’ to invoke the product service’s ‘addProduct’ method (create a new product from the arguments to pass to the service method). If the call is successful, update the scope ‘products’ property from the return data and set the scope property ‘productAdded’ to true
+8. Finally, modify the scope method ‘removeProduct’ to invoke the product service’s ‘removeProduct’ method (passing the index argument). If the call is successful, update the scope ‘products’ property from the return data
 
 ## VERIFICATION
 
