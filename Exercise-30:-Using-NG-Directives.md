@@ -16,11 +16,11 @@ Learn how to use the core (ng) directives
   * link element with text ‘open’, when clicked set the scope ‘status’ property to ‘Open’, and only show this element when the scope ‘status’ property is ‘Closed’
   * h2 element with text ‘Products’ followed by the number of products in the scope products array in ‘()’ (‘Products (number of products)’)
   * table element with class ‘table’, the table should print out all products with the following columns (th label – td value):
-  ** ‘Name’ – product name
-  ** ‘Description’ – product description
-  ** ‘Category’ – product category
-  ** ‘Price’ – product price
-  ** ‘’ – create a button element with class ‘btn btn-sm’ and text ‘remove’, when clicked the behavior ‘removeProduct’ should be invoked and the index of the product passed as an argument
+    * ‘Name’ – product name
+    * ‘Description’ – product description
+    * ‘Category’ – product category
+    * ‘Price’ – product price
+    * ‘’ – create a button element with class ‘btn btn-sm’ and text ‘remove’, when clicked the behavior ‘removeProduct’ should be invoked and the index of the product passed as an argument
   * h2 element with text ‘Add Product’
   * div element with class ‘form-group’, inside this div add the elements below. Adjust the div with class ‘alert’ to only show if the scope property ‘productAdded’ is true. Adjust the four input controls to bind to the scope properties ‘productName’, ‘productDescription’, ‘productCategory’, and ‘productPrice’ respectively
 
