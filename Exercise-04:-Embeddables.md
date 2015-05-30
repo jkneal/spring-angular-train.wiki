@@ -34,3 +34,9 @@ We now need a customer class to keep track of people who purchase our products. 
 1. Start the training application and go to the app home page
 
 1. Click on one of the customer links and verify the resulting JSON contains all of the values you added in data.sql.  Pay close attention to the JSON structure and notice that the name and address objects are nested JSON hashes instead of being included directly in the parent object like we've seen before.
+
+## Bonus Exercise
+
+1. The STORE_T table in our database also has the same address fields as our CUSTOMER_T table.  Let's reuse the same embeddable there as well.
+
+1. Restart the application and visit the store link.  When everything is working correctly you should also see an embedded address object in the JSON which is returned.
