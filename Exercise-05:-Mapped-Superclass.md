@@ -16,10 +16,12 @@ We have several objects in our system now, but we just realized that we need to 
 
 1. Start the training application and go to the app home page
 
-1. Browse through the data for all four classes and ensure they are still being returned appropriately
+1. Browse through the data for all four classes and ensure the `createDate` data is being returned appropriately. (Note: the creation date for the product and customer classes is defaulted to the time when you start the application so it will change each time you start it)
 
 ## Bonus Exercise
 
 1. Change the name of the CREATE_DT field in the PRODUCT_T table to CREATION_DT and update the entry in data.sql appropriately
 
 1. Add an attribute override annotation to the person class which uses a custom @Column annotation to change the name of the field
+
+1. Verify the field is still mapped up appropriately by restarting the application and verify the creation date is still returned appropriately
