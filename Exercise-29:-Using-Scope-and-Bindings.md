@@ -19,3 +19,4 @@ controller:
 1. Start the training application and go to the app home page
 2. Click on the link 'Angular Exercises', verify the page looks like the following:
 
+   [[images/ex29.jpg]]
