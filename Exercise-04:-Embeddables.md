@@ -6,20 +6,28 @@ We now need a customer class to keep track of people who purchase our products. 
 
 1. Add a new table to hold customers in the schema.xml file with the following constraints:
 
- |   Field   |    Type     | Constraints |
- |-----------|-------------|-------------|
- | id        | IDENTITY    | Primary Key |
- | username  | VARCHAR(20) |             |
- | first_name | VARCHAR(40) |             |
- | last_name  | VARCHAR(40) |             |
+ |     Field    |     Type     | Constraints |
+ |--------------|--------------|-------------|
+ | ID           | IDENTITY     | Primary Key |
+ | USERNAME     | VARCHAR(20)  |             |
+ | FIRST_NAME   | VARCHAR(40)  |             |
+ | LAST_NAME    | VARCHAR(40)  |             |
+ | ADDR_LINE1   | VARCHAR(120) |             |
+ | ADDR_CITY    | VARCHAR(120) |             |
+ | ADDR_ST      | VARCHAR(30)  |             |
+ | ADDR_POST_CD | VARCHAR(12)  |             |
 
 1. Add some example data for a customer in the data.sql file
 
-1. Create a new class in the `edu.train.customer` package named `Name` and mark it as an embeddable class
+1. Create a new class in the `edu.train.name` package named `Name` and mark it as an embeddable class
 
-1. Add first and last name properties to the `Name` class which map up to the columns added earlier in the exercise
+1. Add first and last name properties to the `Name` class which map up to the FIRST_NAME and LAST_NAME columns added earlier in the exercise
 
-1. Map up the id, username, and `Name` properties in the `Customer` class
+1. Create a new class in the `edu.train.address` package named `Address` and mark it as an embeddable class
+
+1. Add `line1`, `city`, `state` and `postalCode` properties to the `Address` class which map up to the ADDR_LINE1, ADDR_CITY, ADDR_ST, and ADDR_POST_CD columns added earlier in the exercise
+
+1. Map up the id, username, `Name` and `Address` properties in the `Customer` class
 
 ## Verification
 
