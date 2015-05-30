@@ -40,6 +40,8 @@ Learn how to build custom directives
 ## VERIFICATION
 
 1. Start the training application and go to the app home page
-2. Click on the link 'Angular Exercises', and verify your screen
+2. Click on the link 'Angular Exercises', and verify your page looks like the following:
+
+   [[images/ex33.jpg]]
 
 3. Now click the ‘add to cart’ button for some of the records (including some you create). Verify the cart count and total are incremented correctly, and the ‘add to cart’ button is hidden
