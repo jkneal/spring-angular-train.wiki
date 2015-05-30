@@ -4,15 +4,40 @@ Learn how to use the core (ng) directives
 
 ## Instructions
 
-1. In store-controller.js, add the following data to the scope for the controller ‘storeCrtl’
-controller:
-  * name - 'Joe\'s Sports Store'
-  * address = '5100 51st Chicago, IL'
-  * Now add a method to the scope named ‘getStatus’. The method should take no arguments and return the string ‘Open’
-3. In app.html, add the following elements to the div with class ‘container’:
-  * `h1` element, within the body write the value for scope property ‘name’
-  * `address` element, within the body write the value for scope property ‘address’
-  * `span` element with class ‘label label-default’, within the body write the result of invoking the scope method ‘getStatus’
+1. In store-controller.js, within the ‘storeCrtl’ controller, add the following scope:
+ * products = { name: "Basketball", description: "IU Branded", category: "Game Balls", price: 20 }, {name: "Football", description: "Purdue Branded", category: "Game Balls", price: 35}
+  * productAdded = 'false’
+  * status = ‘Open’
+2. Now modify the behavior named ‘getStatus’ to return the value of the scope property ‘status’
+3. Next add a behavior named ‘addProduct’. The method should add take a product’s name, description, category, and price as arguments, then create a new product object and add it to the products array. Afterwards, set ‘productAdded’ to true
+4. Next add a behavior named ‘removeProduct’. The method should take the index of the product item to remove as an argument. Within the function, remove the product at that index using the array splice method
+5. In app.html, add the following elements after the span that shows the status:
+  * link element with text ‘close’, when clicked set the scope ‘status’ property to ‘Closed’, and only show this element when the scope ‘status’ property is ‘Open’
+  * link element with text ‘open’, when clicked set the scope ‘status’ property to ‘Open’, and only show this element when the scope ‘status’ property is ‘Closed’
+  * h2 element with text ‘Products’ followed by the number of products in the scope products array in ‘()’ (‘Products (number of products)’)
+  * table element with class ‘table’, the table should print out all products with the following columns (th label – td value):
+  ** ‘Name’ – product name
+  ** ‘Description’ – product description
+  ** ‘Category’ – product category
+  ** ‘Price’ – product price
+  ** ‘’ – create a button element with class ‘btn btn-sm’ and text ‘remove’, when clicked the behavior ‘removeProduct’ should be invoked and the index of the product passed as an argument
+  * h2 element with text ‘Add Product’
+  * div element with class ‘form-group’, inside this div add the elements below. Adjust the div with class ‘alert’ to only show if the scope property ‘productAdded’ is true. Adjust the four input controls to bind to the scope properties ‘productName’, ‘productDescription’, ‘productCategory’, and ‘productPrice’ respectively
+
+     ```html
+    <div class="alert alert-success”>Product was successfully added!
+      <button class="close" data-dismiss="alert" ngclick="productAdded=false"><span>&times;</span></button>
+    </div>
+    <label>Product Name</label><input class="form-control"/>
+    <label>Product Description</label><input class="form-control"/>
+    <label>Product Category</label><input class="form-control"/>
+    <label>Product Price</label><input class="form-control"/>
+    ```
+
+  * button element with class ‘btn btn-primary’ and text ‘add’, when clicked the behavior ‘addProduct’ should be invoked and passed ‘productName’, ‘productDescription’, ‘productCategory’, and ‘productPrice’ as arguments
+6. In the client directory, create a new directory named partials
+7. In the partials directory, create a new file named products.html
+8. Move the content starting with the h2 ‘Products’ header from app.html to products.html, then include products.html from app.html only if the scope ‘status’ property is ‘Open’ (hint: ngIf)
 
 ## VERIFICATION
 
