@@ -10,8 +10,8 @@ We now need a customer class to keep track of people who purchase our products. 
  |-----------|-------------|-------------|
  | id        | IDENTITY    | Primary Key |
  | username  | VARCHAR(20) |             |
- | firstName | VARCHAR(40) |             |
- | lastName  | VARCHAR(40) |             |
+ | first_name | VARCHAR(40) |             |
+ | last_name  | VARCHAR(40) |             |
 
 1. Add some example data for a customer in the data.sql file
 
