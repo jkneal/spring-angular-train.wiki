@@ -25,4 +25,4 @@ We now need a customer class to keep track of people who purchase our products. 
 
 1. Start the training application and go to the app home page
 
-1. Click on the customer link and verify the resulting JSON contains all of the values you add in data.sql.  Pay close attention to the JSON structure and notice that the name object is a nested JSON hash.
+1. Click on one of the customer links and verify the resulting JSON contains all of the values you added in data.sql.  Pay close attention to the JSON structure and notice that the name object is a nested JSON hash instead of being included directly in the parent object like we've seen before.
