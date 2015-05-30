@@ -21,7 +21,7 @@ We now need a customer class to keep track of people who purchase our products. 
 
 1. Create a new class in the `edu.train.name` package named `Name` and mark it as an embeddable class
 
-1. Add first and last name properties to the `Name` class which map up to the FIRST_NAME and LAST_NAME columns added earlier in the exercise
+1. Add `firstName` and `lastName` properties to the `Name` class which map up to the FIRST_NAME and LAST_NAME columns added earlier in the exercise
 
 1. Create a new class in the `edu.train.address` package named `Address` and mark it as an embeddable class
 
