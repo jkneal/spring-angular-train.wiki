@@ -25,3 +25,7 @@ We have several objects in our system now, but we just realized that we need to 
 1. Add an attribute override annotation to the person class which uses a custom @Column annotation to change the name of the field
 
 1. Verify the field is still mapped up appropriately by restarting the application and verify the creation date is still returned appropriately
+
+## Cleanup
+
+You may have noticed that Lombok started throwing a warning in your classes which extend another class.  This happens because Lombok will not call equals and hashcode methods on the superclass unless it is explicitly instructed to call them.  You can remove the warning by adding "@EqualsAndHashCode(callSuper=true)" so Lombok will call the methods on the superclass.
