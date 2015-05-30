@@ -1,7 +1,1 @@
-## Goals
-
-
-## Instructions
-
-
-## Verification
+## Scratched!
