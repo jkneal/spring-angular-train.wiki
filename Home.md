@@ -42,6 +42,6 @@
 * [Exercise 30: Using NG Directives](Exercise 30%3A Using NG Directives)
 * [Exercise 31: Using Filters](Exercise 31%3A Using Filters)
 * [Exercise 32: Services](Exercise 32%3A Services)
-* [Exercise 33: Custom Directives](Exercise 33%3A  Custom Directives)
+* [Exercise 33: Custom Directives](Exercise 33%3A Custom Directives)
 * [Exercise 34: Routes and Views](Exercise 34%3A Routes and Views)
 * [Exercise 35: Angular Hack!](Exercise 35%3A Angular Hack!)
