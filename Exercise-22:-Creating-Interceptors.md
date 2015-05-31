@@ -15,7 +15,7 @@ Learn how to create controller interceptors
     return true;
   ```
 
-3. Now in the method `postHandle`, check if the view name on the `modelAndView` (argument) is 'shop/add-product'. If so then also check if the `canAddProducts` methods of the user session is not true (retrieve from the request attribute). If both conditions are met, then set the view name to 'access-error' on `modelAndView`. Make sure to also check if modelAndView or the user session object are null. If either one are, return without doing the above check.
+3. Now in the method `postHandle`, check if the view name on the `modelAndView` (argument) is 'shop/add-product'. If so then also check if the `canAddProducts` method of the user session is not true (retrieve from the request attribute). If both conditions are met, then set the view name to 'access-error' on `modelAndView`. Make sure to also check if modelAndView or the user session object are null. If either one are, return without doing the above check.
 
 4. In `edu.train`, add a class named 'TrainWebConfig' that extends `org.springframework.web.servlet.config.annotation.WebMvcConfigurerAdapter`. Add this as a Spring configuration class. Finally register the interceptor created in step 1 (to intercept all controllers)
 
