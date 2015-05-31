@@ -35,7 +35,7 @@ Learn how to accept request input in controller methods, including query paramet
  >
  >  Sort By is id
 
-3. Click on the link 'Ex 15 Default Sort'. Verify you get the result:
+3. Now go back to the menu and click on the link 'Ex 15 Default Sort'. Verify you get the result:
 
  >  You invoked controller method:
  >
@@ -45,7 +45,7 @@ Learn how to accept request input in controller methods, including query paramet
  >
  >  Sort By is name
 
-4. Click on the link 'Ex 15 Delete By Id'. Verify you get the result:
+4. Now go back to the menu and click on the link 'Ex 15 Delete By Id'. Verify you get the result:
 
  >  You invoked controller method:
  >
