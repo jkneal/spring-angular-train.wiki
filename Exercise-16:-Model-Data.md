@@ -8,7 +8,7 @@ Learn how to invoke services and populate model data for views.
 
 2. Now create a method named 'getAllProducts' that maps to '/shop' and accepts Http Get methods. The method return type should be a String
 
-3. Add a method argument of type `org.springframework.ui.Model` and with name 'model'
+3. In getAllProducts, add a method argument of type `org.springframework.ui.Model` and with name 'model'
 
 4. Populate the model with the following attributes (note to invoke the repositories you will need to autowire them as dependencies for the controller):
 
@@ -17,7 +17,7 @@ Learn how to invoke services and populate model data for views.
  | store | Invoke the `edu.train.store.StoreRepository` method `find` with the values: "Joe's Sports Store", "Joe" |
  | products | Invoke the `edu.train.product.ProductRepository` method `findAll` |
 
-5. Finally return the String "shop"
+5. Finally in getAllProducts, return the String "shop"
 
 6. In the same controller, expose a model attribute named "shoppingOptions". This should be a List with the following values: "In Store", "Online", and "Order"
 
