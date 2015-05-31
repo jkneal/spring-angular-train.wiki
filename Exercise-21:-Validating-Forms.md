@@ -31,7 +31,7 @@ Learn how to create formatters. Learn how to validate forms and display errors.
 
 5. In `src/main/resources`, create a new file named 'ValidationMessages.properties'
 
-6. Now add the following custom validation messages (for the validations in step 3):
+6. Now add the following custom validation messages (for the validations in step 3, make sure to specify the custom messages on the annotation):
 
  | Validation   |      Message Key    |  Message |
  |----------|:-------------:|:-------------:|
