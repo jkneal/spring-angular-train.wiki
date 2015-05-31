@@ -16,7 +16,7 @@ Learn the basics of RESTFul services and how to create them using Spring MVC
 3. Now refactor the controller `edu.train.product.InventoryController` to be a rest controller. To implement the methods use `productRepository`. Also make the following adjustments:
   * Remove the method deleteProduct
   * `addProducts` should accept Http Put methods, and after adding the product return all products
-  * `searchProducts' should invoke the method `productRepository.findByNameMatching`
+  * `searchProducts` should invoke the method `productRepository.findByNameMatching`
   * `deleteProductById` should map to the path '/inventory/{id}' and accept Http Delete methods. This method should also return `ResponseEntity<Void>`. Within the method, first check if the id given is a valid product (by using the productRepository). If the id is not valid, return the Http status code 404. Otherwise carry out the deletion and return 200
 
 ## VERIFICATION
