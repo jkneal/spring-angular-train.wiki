@@ -28,14 +28,14 @@ Learn how to build forms using Spring and Thymeleaf. Learn how to add items.
  ```
 
 3. Now within the main container, add the following content:
- * An h4 header with the text 'Add Product'
- * A form tag that posts to '/shop/add' and works with the model object 'product'
- * Within the form, add an input of type 'text' that points to the field `name`. Before the input, add a label with text 'Product Name'
- * After the input, add a textarea that points to the field `description`. Before the textarea, add a label with text 'Product Description'
- * After the textarea, add a select that points to the field `category`. Add the CSS class 'browser-default' to the select tag. Before the select, add a label with text 'Product Category'
- * Now using the model attribute `categories`, generate options for the select just created. Use the category `id` property as the option value, and the `code` property as the option text
- * After the select, add an input of type 'number' that points to the field `price`. Before the input, add a label with the text 'Product Price'
- * Finally add a paragraph tag. Within the paragraph, add a button tag with type 'submit' and CSS class 'btn'. For the button text use 'Add'
+ * An `h4` header with the text 'Add Product'
+ * A `form` tag that posts to '/shop/add' and works with the model object 'product'
+ * Within the form, add an `input` of type 'text' that points to the field `name`. Before the input, add a `label` with text 'Product Name'
+ * After the input, add a `textarea` that points to the field `description`. Before the textarea, add a `label` with text 'Product Description'
+ * After the textarea, add a `select` that points to the field `category`. Add the CSS class 'browser-default' to the select tag. Before the select, add a `label` with text 'Product Category'
+ * Now using the model attribute `categories`, generate options for the select just created. Use the category `id` property as the `option` value, and the `code` property as the option text
+ * After the select, add an `input` of type 'text' that points to the field `price`. Before the input, add a `label` with the text 'Product Price'
+ * Finally add a paragraph (`p`) tag. Within the paragraph, add a `button` tag with type 'submit' and CSS class 'btn'. For the button text use 'Add'
 
 4. Now open `edu.train.shop.ShopController`. Add a method named 'getAddProduct' that maps to the path '/add' and accepts Http Get methods. The method should accept an argument with name 'model' and type `org.springframework.ui.Model`. Add a new edu.train.product.Product instance as a model attribute with name 'product'. Finally, return the logical view for the html file you created in step 1
 
