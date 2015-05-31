@@ -22,9 +22,9 @@ Learn how to build Spring EL statements. Learn how to create variable expression
       </div>
   ```
 
-4. Within this div and before the hyperlink, add a div with the text 'Please Login to Shop'. Only display this div if the request attribute named 'userSession' is null and the model property 'browsing' is not true
+4. Within this div and before the hyperlink, add a `div` with the text 'Please Login to Shop'. Only display this div if the request attribute named 'userSession' is null and the model property 'browsing' is not true
 
-5. After the div you created in step 4, add a second div. This div should contain a span tag that displays the text 'Welcome ' followed by the value for the 'userName' property of the object stored in the request attribute 'userSesson'. Only display the div if the request attribute named 'userSession' is not null
+5. After the div you created in step 4, add a second `div`. This div should contain a `span` tag that displays the text 'Welcome ' followed by the value for the 'userName' property of the object stored in the request attribute 'userSesson'. Only display the div if the request attribute named 'userSession' is not null
 
 ## VERIFICATION
 
