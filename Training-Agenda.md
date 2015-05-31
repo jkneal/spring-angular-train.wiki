@@ -2,6 +2,12 @@
 
 ## Monday (Day 1)
 
+ | Class   |      Table    |
+ |----------|:-------------:|
+ | edu.train.store.Store | STORE_T |
+ | edu.train.product.Product | PRODUCT_T   |
+ | edu.train.order.Order | ORDER_T |
+
   | Start Time   |  End Time |     Topic    |
   |:---------- |:------------- |:------------- |
   | 8:00 AM | 8:15 AM | Introductions |
