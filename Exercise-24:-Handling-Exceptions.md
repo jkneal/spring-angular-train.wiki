@@ -14,4 +14,4 @@ Learn how to handle exceptions with Spring MVC
 
 1. Start the training application and go to the app home page
 2. Click on the link 'Ex 24 Delete Invalid'. Verify you receive an alert with the message "Error in request: status code: 404"
-3. Now go back to the menu and click on the link 'Ex 24 Access'. Verify you see page with the message "Sorry. You do not have access to the requested page."
+3. Now click on the link 'Ex 24 Access'. Verify you see page with the message "Sorry. You do not have access to the requested page."
