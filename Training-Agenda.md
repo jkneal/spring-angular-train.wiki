@@ -1,9 +1,11 @@
-# Monday (Day 1)
+> Training will begin at 8:00 AM each day and conclude at 5:00 PM each day.
 
-# Tuesday (Day 2)
+## Monday (Day 1)
 
-# Wednesday (Day 3)
+## Tuesday (Day 2)
 
-# Thursday (Day 4)
+## Wednesday (Day 3)
 
-# Friday (Day 5)
+## Thursday (Day 4)
+
+## Friday (Day 5)
