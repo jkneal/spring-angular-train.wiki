@@ -9,7 +9,7 @@ Learn how to create controller interceptors
 2. In the method `preHandle`, add the following code. After you are done remove this code from `edu.train.shop.ShopController#getAllProducts`
 
   ```java
-      if (request.getParameter("user") != null) {
+    if (request.getParameter("user") != null) {
       request.setAttribute("userSession", new UserSession(request.getParameter("user")));
     }
     return true;
