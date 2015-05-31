@@ -50,4 +50,4 @@ Learn how to forward to views and redirect. Learn how to create Thymeleaf templa
 
 [[images/ex18.png]]
 
-3. Not click the link with text 'Back', and verify you are returned to the app home page (menu)
+3. Not click the link with text 'Back' and verify you are returned to the app home page (menu)
