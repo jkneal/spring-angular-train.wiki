@@ -33,7 +33,7 @@ Learn how to forward to views and redirect. Learn how to create Thymeleaf templa
 
 4. Now within the main tag, add a hyperlink for the path '/shop/back'. Display 'Back' for the link text, and add the CSS class 'right'
 
-5. After the link you created in step 4, add a blockquote. The blockquote should display the external message with key 'msgs.todaysSales', and default to the text "Today's Sales" (for natural templating). Finally add the CSS classes 'red-text' and 'text-lighten-1'
+5. After the link you created in step 5, add a blockquote. The blockquote should display the external message with key 'msgs.todaysSales', and default to the text "Today's Sales" (for natural templating). Finally add the CSS classes 'red-text' and 'text-lighten-1'
 
 6. In `src/main/resources` create a new file named 'messages.properties'
 
