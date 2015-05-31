@@ -3,8 +3,8 @@
 ## Monday (Day 1)
 
   | Start Time   |  End Time |     Topic    |
-  |:----------|:-------------|:-------------|
-  | 800 AM | 815 AM | Introductions |
+  |:---------- |:------------- |:------------- |
+  | 8:00 AM | 8:15 AM | Introductions |
 
 ## Tuesday (Day 2)
 
