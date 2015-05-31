@@ -8,7 +8,7 @@ Learn how to handle exceptions with Spring MVC
 
 2. Now open `edu.train.product.InventoryController`. Modify the method `deleteProductById' to use the exception (you created in step 1) if the product does not exist (note, you will not longer need to use ResponseEntity)
 
-3. In `edu.train`, create a new class named 'ExceptionHandlers'. This class should apply controller advice (for all controllers). Within this class, add a method named 'handleAccessException' that handles exceptions of type `edu.train.AccessException`. The method should return the logical view name 'access-error
+3. In `edu.train`, create a new class named 'ExceptionHandlers'. This class should apply controller advice (for all controllers). Within this class, add a method named 'handleAccessException' that handles exceptions of type `edu.train.AccessException`. The method should return the logical view name 'access-error'
 
 ## VERIFICATION
 
