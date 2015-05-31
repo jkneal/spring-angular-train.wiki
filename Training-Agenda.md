@@ -2,6 +2,8 @@
 
 ## Monday (Day 1)
 
+
+
 ## Tuesday (Day 2)
 
 ## Wednesday (Day 3)
