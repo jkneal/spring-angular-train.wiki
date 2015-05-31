@@ -19,7 +19,7 @@ Learn how to create formatters. Learn how to validate forms and display errors.
 
 2. Now register your new formatter (add as a bean)
 
-3. In `src/main/resources/shop/add-product.html`, within the products table, modify the price expression so that it uses the Spring conversion service
+3. In `src/main/resources/shop/index.html`, within the products table, modify the price expression so that it uses the Spring conversion service
 
 4. In `edu.train.product.Product`, add the following field validations:
 
