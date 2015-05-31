@@ -50,6 +50,6 @@ Learn how to build forms using Spring and Thymeleaf. Learn how to add items.
 
  [[images/ex20.png]]
 
-3. Verify you have five items available in the category select
+3. Verify you have five items available in the product category select
 
-4. Now complete each of the fields on the add product page then click 'Add'. Verify you are returned to the shop page and the item you added appears in the products table (should be last item)
+4. Now complete each of the fields on the add product page and click 'Add'. Verify you are returned to the shop page and the item you added appears in the products table (should be last item)
