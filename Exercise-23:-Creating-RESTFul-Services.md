@@ -25,6 +25,6 @@ Learn the basics of RESTFul services and how to create them using Spring MVC
 2. Click on the link 'Ex 23 Get Product'. Verify the the JSON for product with id 1 is returned
 3. Now go back to the menu and click on the link 'Ex 23 Get All'. Verify the JSON for all five products is returned.
 4. Now go back to the menu and click on the link 'Ex 23 Add'. Verify you receive an alert with the message "Product added successfully"
-5. Now go back to the menu and click on the link 'Ex 23 Search'. Verify the JSON for products with names "Baseball" and "Basketball" is returned (with the products in that order)
+5. Now click on the link 'Ex 23 Search'. Verify the JSON for products with names "Baseball" and "Basketball" is returned (with the products in that order)
 6. Now go back to the menu and click on the link 'Ex 23 Delete'. Verify you receive an alert with the message "Product deleted successfully"
-7. Now go back to the menu and click on the link 'Ex 23 Delete Invalid'. Verify you receive an alert with the message "Error in request: status code: 404"
+7. Now click on the link 'Ex 23 Delete Invalid'. Verify you receive an alert with the message "Error in request: status code: 404"
