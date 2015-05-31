@@ -20,7 +20,7 @@ Learn how to accept request input in controller methods, including query paramet
 
 3. For the sortBy argument, configure a default value of 'name' (the default for when a request parameter is not passed)
 
-4. Now for method `deleteProductById`, add a method argument that maps to the path variable 'id'
+4. Now for method `deleteProductById`, add a method argument of type `String` that maps to the path variable 'id'
 
 ## VERIFICATION
 
