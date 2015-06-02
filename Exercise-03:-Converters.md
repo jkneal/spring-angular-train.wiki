@@ -23,4 +23,4 @@ The Product class needs to have an additional field which indicates whether the 
      "quantity" : 5,
      "backorderAvailable" : true
 
-1. Use the H2 database viewer to confirm the information is stored as a string value.
+1. Use the H2 database viewer to confirm the information is stored as a string value
