@@ -13,7 +13,7 @@ Try using Project Lombok to remove some of the boilerplate code we had to add in
  | edu.train.product.Product | name | String | NAME | false |
  | edu.train.product.Product | quantity | int | QTY | false |
  | edu.train.store.Store | website | String | WEBSITE | true |
- | edu.train.store.Order | total | BigDecimal (scale=2, precision=19) | OPEN | true |
+ | edu.train.store.Order | total | BigDecimal (scale=2, precision=19) | TOTAL | true |
  | edu.train.store.Order | createDate | java.util.Date (temporal=Timestamp) | CREATE_DT | false |
 
 3. In `Order`, add a field named `quantity` of type `int`. This field should not be persisted.
