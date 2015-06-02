@@ -1,17 +1,23 @@
 ## Goals
 
-We now need some basic auditing capabilities on some of our objects.  We should track the times when our objects are created or updated.
+In an earlier exercise we added a dateCreated field to our mapped superclass.  There is also a new `lastUpdateDate` property which we'll use to track the last time a modification to an object is saved to the database.  Now that we have entity listeners let's see how we can use them to keep track of this information.
 
 ## Instructions
 
-1. Add dateCreated and dateLastModified to the mapped superclass
+1. Review the new tests in the `StoreRepositoryTest` class
 
-1. Add methods with @PrePersist and @PreUpdate to set the time when the objects are created or modified
+1. Run the tests and verify the two new tests are failing
+
+1. Review the new property in the `GenericEntity` class
+
+1. Add a method with @PrePersist which updates the `dateCreated` and `dateLastModified` properties to the current time before the object is saved to the database
+
+1. Run the tests and verify the `testCreationDateSet` test now passes
+
+1. Add a method with @PreUpdate which updates the `dateLastModified` to the current time before the object is saved to the database
+
+1. Run the tests and verify the `testLastUpdateDate` test now passes
 
 ## Verification
 
-1. Start the training application and go to the app home page
-
-1. Click the "Update Product" button which will update the name of a product in the database
-
-1. Click the product link and verify you see a different name for the product in the JSON
+1. The test cases will pass when the exercise is complete
