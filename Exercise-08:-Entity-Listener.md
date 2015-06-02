@@ -21,3 +21,7 @@ In an earlier exercise we added a dateCreated field to our mapped superclass.  T
 ## Verification
 
 1. The test cases will pass when the exercise is complete
+
+## Bonus Exercise
+
+If you have additional time you can implement other methods using the various listener annotations which log when they are called.  You can then execute the tests to see when each method logs when it is called in the lifecycle.
