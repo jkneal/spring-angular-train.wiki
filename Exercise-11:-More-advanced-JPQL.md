@@ -20,6 +20,7 @@ This is the final exercise for the JPA module.  In this exercise we will impleme
 1. Run the tests again to verify the `testFindByNameAndOwner` test now passes
 
 1. Implement the `countStoresByStatus` method in the `JpaStoreRepository`.  Use JPQL to create a query with a status parameter and uses the count function which will allow you to find a single store by its name and owner.
+  * Note: Keep in mind the count function returns a Long
 
 1. Run the tests again to verify the `testCountStoresByStatus` test now passes
 
