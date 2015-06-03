@@ -12,7 +12,7 @@ Our store API has a few methods which we have not implemented yet: finding all s
 
 1. Now that you have created the query directly in your repository convert it into a named query on our `Store` class
 
-1. Refactor the `findAll` method to use the new named query
+1. Refactor the `findAll` method in the `JpaStoreRepository` class to use the new named query
 
 1. Run the tests again to verify that the `testFindAll` test still passes
 
