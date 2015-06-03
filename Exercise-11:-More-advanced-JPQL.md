@@ -13,7 +13,7 @@ This is the final exercise for the JPA module.  In this exercise we will impleme
 
 1. Implement the `findByNameWithWildcard` method in the `JpaStoreRepository`.  Use JPQL and the LIKE operator which will take in a string containing % as a wildcard character and return all of the stores which match that pattern.
 
-1. Run the tests again to verify the `testFindByNameWithWildcard` test now passes
+1. Run the tests again to verify the `testFindByNameWithWildcard` and `testFindByNameWithWildcardMatchAll` tests now pass
 
 1. Implement the `findByNameAndOwner` method in the `JpaStoreRepository`.  Use JPQL to create a query with name and owner parameters which will allow you to find a single store by its name and owner.
 
