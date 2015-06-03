@@ -10,9 +10,11 @@ Our store API has a few methods which we have not implemented yet: finding all s
 
 1. Run the tests again to verify that the `testFindAll` test now passes
 
-1. Implement the `findByNameAndOwner` method in the `JpaStoreRepository`.  Use JPQL to create a query with name and owner parameters which will allow you to find a single store by its name and owner.
+1. Now that you have created the query directly in your repository convert it into a named query on our `Store` class
 
-1. Run the tests again to verify the `testFindByNameAndOwner` test now passes
+1. Refactor the `findAll` method to use the new named query
+
+1. Run the tests again to verify that the `testFindAll` test still passes
 
 ## Verification
 
