@@ -9,9 +9,9 @@
 * [Exercise 05: Mapped Superclass](Exercise 05%3A Mapped Superclass)
 * [Exercise 06: Relationship Mappings](Exercise 06%3A Relationship Mappings)
 * [Exercise 07: Basic Entity Operations](Exercise 07%3A Basic Entity Operations)
-* [Exercise 09: Entity Listeners](Exercise 09%3A Entity Listeners)
-* [Exercise 10: Entity Validation](Exercise 10%3A Entity Validation)
-* [Exercise 11: JPQL](Exercise 11%3A JPQL)
+* [Exercise 08: Entity Listeners](Exercise 08%3A Entity Listeners)
+* [Exercise 09: Entity Validation](Exercise 09%3A Entity Validation)
+* [Exercise 10: JPQL](Exercise 11%3A JPQL)
 
 ## Spring
 
