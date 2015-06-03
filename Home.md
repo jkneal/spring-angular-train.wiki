@@ -12,6 +12,7 @@
 * [Exercise 08: Entity Listeners](Exercise 08%3A Entity Listeners)
 * [Exercise 09: Entity Validation](Exercise 09%3A Entity Validation)
 * [Exercise 10: JPQL](Exercise 10%3A JPQL)
+* [Exercise 11: More advanced JPQL](Exercise 11%3A More advanced JPQL)
 
 ## Spring
 
