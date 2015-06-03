@@ -1,6 +1,6 @@
 ## Goals
 
-Our store API has a few methods which we have not implemented yet: finding all stores and finding a store by its name and owner.  We will use JPQL to implement these new methods.
+Our store API has a few methods which we have not implemented yet and we will now implement the first: finding all stores.  We will use JPQL and a named query to implement this method.
 
 ## Instructions
 
