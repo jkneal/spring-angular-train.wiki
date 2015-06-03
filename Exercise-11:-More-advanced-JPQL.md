@@ -25,6 +25,7 @@ This is the final exercise for the JPA module.  In this exercise we will impleme
 1. Run the tests again to verify the `testCountStoresByStatus` test now passes
 
 1. Implement the `findStoresCreatedToday` method in the `JpaStoreRepository`.  Use JPQL to create a query which uses the CURRENT_DATE function to find all of the stores which have been created today.
+  * Note: You can also do basic addition with the CURRENT_DATE function as well (e.g. "CURRENT_DATE + 1" would be tomorrow's date)
 
 1. Run the tests again to verify the `testFindStoresCreatedToday` test now passes
 
