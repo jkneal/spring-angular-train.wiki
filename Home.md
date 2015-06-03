@@ -11,7 +11,7 @@
 * [Exercise 07: Basic Entity Operations](Exercise 07%3A Basic Entity Operations)
 * [Exercise 08: Entity Listeners](Exercise 08%3A Entity Listeners)
 * [Exercise 09: Entity Validation](Exercise 09%3A Entity Validation)
-* [Exercise 10: JPQL](Exercise 11%3A JPQL)
+* [Exercise 10: JPQL](Exercise 10%3A JPQL)
 
 ## Spring
 
