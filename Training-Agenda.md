@@ -1,4 +1,4 @@
-> Training will begin at 8:00 AM each day and conclude at 5:00 PM each day.
+> Training will begin at 7:30 AM each day and conclude at 4:00 PM each day.
 
 ### Monday (Day 1)
 
